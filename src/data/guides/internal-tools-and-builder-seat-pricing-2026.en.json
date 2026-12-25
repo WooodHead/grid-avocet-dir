@@ -1,0 +1,393 @@
+{
+  "slug": "internal-tools-and-builder-seat-pricing-2026",
+  "title": "2026 Internal Tools & Builder-Seat Pricing Guide",
+  "subtitle": "Dual-seat math for Retool ($10/$5 Team, $50/$15 Business) compared against UI Bakery, Jet Admin, Budibase, and Xano across real team sizes.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and SPDX license reference only; NOT information-security certification, data-compliance advice, or engineering sign-off. Verify live tier limits, overage add-ons, and contract terms directly on each vendor's official pricing page before purchasing.",
+  "sections": [
+    {
+      "heading": "1. Market Snapshot & 2026 Rate Card Overview",
+      "paragraphs": [
+        "GridAvocet tracks 173 platforms across five operational software categories, including 34 internal-tool platforms and 38 no-code app builders. Of the 173 tracked products, 54 publish verifiable pricing or clean-SPDX open-source licenses (9 commercial SaaS, 26 freemium SaaS, and 19 clean-SPDX repositories totaling 330,664 GitHub stars), while 119 remain quote-only.",
+        "This guide focuses on the five published SaaS rate cards most frequently compared for internal dashboards, admin panels, and API backends: Retool, UI Bakery, Jet Admin, Budibase, and Xano. Because each vendor prices builders, internal end users, and workspace tiers differently, headline entry prices rarely match 12-month invoice totals."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category & Billing Model",
+          "Free Tier",
+          "Entry Paid (Annual / Monthly)",
+          "Higher Published Tiers"
+        ],
+        "rows": [
+          [
+            "Retool",
+            "Internal tools · Dual seat (builder + user)",
+            "$0 (up to 5 users)",
+            "Team: $10/b + $5/u annual ($12/b + $6/u monthly)",
+            "Business: $50/b + $15/u annual"
+          ],
+          [
+            "UI Bakery",
+            "Internal tools · Per builder",
+            "$0",
+            "Standard: $20/builder/mo annual ($25/mo monthly)",
+            "Higher builder tiers listed at $35–$40/mo"
+          ],
+          [
+            "Jet Admin",
+            "Internal tools · Flat tier",
+            "$0",
+            "Starter: $20/mo annual ($25/mo monthly)",
+            "Growth: $75/mo annual ($89/mo monthly)"
+          ],
+          [
+            "Budibase",
+            "Internal tools · Flat tier + add-ons",
+            "$0",
+            "Pro cloud: $299/mo annual ($299/mo monthly)",
+            "Business/Pro up to $299/mo flat plus creator/user add-ons"
+          ],
+          [
+            "Xano",
+            "No-code backend · Flat tier",
+            "$0",
+            "Launch: $85/mo annual ($99/mo monthly)",
+            "Scale: $224/mo annual ($249/mo monthly)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. How Retool Dual-Seat Pricing Works",
+      "paragraphs": [
+        "Unlike flat workspace plans or builder-only subscriptions, Retool bills two separate seat categories on the same invoice: builder seats (staff who create or edit apps) and internal end-user seats (staff who only open and operate those apps). The Free plan stays at $0 for up to 5 users, which works for early evaluation.",
+        "Once a workspace exceeds Free plan limits, every additional builder and every additional internal user adds recurring cost. On Team, annual billing lowers both seat types by 16.7% compared with monthly billing ($10 vs $12 per builder, and $5 vs $6 per end user). On Business, our verified snapshot records the annual rate ($50 per builder plus $15 per user); monthly Business pricing is not listed in our snapshot and should be confirmed on Retool's pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Retool Tier",
+          "Builder Seat / mo",
+          "Internal End-User Seat / mo",
+          "Billing Cycle in Snapshot",
+          "Monthly Formula"
+        ],
+        "rows": [
+          [
+            "Free",
+            "$0",
+            "$0",
+            "Free (up to 5 users)",
+            "$0 total up to 5 users"
+          ],
+          [
+            "Team (Annual)",
+            "$10",
+            "$5",
+            "Annual billing",
+            "($10 × builders) + ($5 × users)"
+          ],
+          [
+            "Team (Monthly)",
+            "$12",
+            "$6",
+            "Monthly billing",
+            "($12 × builders) + ($6 × users)"
+          ],
+          [
+            "Business (Annual)",
+            "$50",
+            "$15",
+            "Annual billing",
+            "($50 × builders) + ($15 × users)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Upgrading from Team annual to Business annual multiplies each builder seat by 5x ($10 to $50) and each end-user seat by 3x ($5 to $15).",
+        "Because operations teams typically employ far more viewers than builders, end-user fees become the primary budget line above roughly 20 total staff.",
+        "Retool's formula charges per assigned seat, so periodic audits of inactive internal user accounts directly lower renewal totals."
+      ]
+    },
+    {
+      "heading": "3. Team Scaling Cost Matrix (1b+0u to 20b+250u)",
+      "paragraphs": [
+        "The matrix below applies each vendor's verified 2026 base rate card to six realistic staffing profiles, from a solo maker (1 builder, 0 extra end users) through a mid-market rollout (10 builders, 100 end users) and a large internal deployment (20 builders, 250 end users). All figures reflect monthly run-rates in USD before local taxes.",
+        "Important reading note: Jet Admin and Budibase are listed as flat base tiers in our snapshot. Exact seat caps on Jet Admin plans and exact per-creator or per-user add-on fees on Budibase Pro ($299/mo base) are not included in our snapshot and must be verified with each vendor before finalizing a large-team budget."
+      ],
+      "table": {
+        "headers": [
+          "Scenario (b + u)",
+          "Retool Team (Annual)",
+          "Retool Team (Monthly)",
+          "Retool Business (Annual)",
+          "UI Bakery Std (Annual, $20/b)",
+          "Jet Admin Base (Annual)",
+          "Budibase Pro Base (Annual)"
+        ],
+        "rows": [
+          [
+            "1b + 0u",
+            "$10/mo ($120/yr)*",
+            "$12/mo ($144/yr)*",
+            "$50/mo ($600/yr)",
+            "$20/mo ($240/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ],
+          [
+            "2b + 5u",
+            "$45/mo ($540/yr)",
+            "$54/mo ($648/yr)",
+            "$175/mo ($2,100/yr)",
+            "$40/mo ($480/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ],
+          [
+            "3b + 20u",
+            "$130/mo ($1,560/yr)",
+            "$156/mo ($1,872/yr)",
+            "$450/mo ($5,400/yr)",
+            "$60/mo ($720/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ],
+          [
+            "5b + 50u",
+            "$300/mo ($3,600/yr)",
+            "$360/mo ($4,320/yr)",
+            "$1,000/mo ($12,000/yr)",
+            "$100/mo ($1,200/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ],
+          [
+            "10b + 100u",
+            "$600/mo ($7,200/yr)",
+            "$720/mo ($8,640/yr)",
+            "$2,000/mo ($24,000/yr)",
+            "$200/mo ($2,400/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ],
+          [
+            "20b + 250u",
+            "$1,450/mo ($17,400/yr)",
+            "$1,740/mo ($20,880/yr)",
+            "$4,750/mo ($57,000/yr)",
+            "$400/mo ($4,800/yr)",
+            "$20 Starter / $75 Growth",
+            "$299/mo + add-ons"
+          ]
+        ]
+      },
+      "bullets": [
+        "*Retool Free covers up to 5 users at $0; the 1b+0u row shows the paid Team and Business formula rates for direct tier comparison.",
+        "At 2b+5u, Retool Team annual ($45/mo) and UI Bakery Standard annual ($40/mo) sit within $5/mo of each other.",
+        "At 10b+100u, Retool Team annual ($600/mo) is 3.0x UI Bakery Standard builder-only billing ($200/mo), while Retool Business annual ($2,000/mo) reaches $24,000/yr.",
+        "At 20b+250u, Retool Business annual ($4,750/mo, $57,000/yr) exceeds Budibase's $299/mo flat base before add-ons and gives finance teams a strong benchmark for evaluating self-hosted open-source options."
+      ]
+    },
+    {
+      "heading": "4. End-User Cost Share & Annual Billing Savings",
+      "paragraphs": [
+        "When buyers miscalculate internal-tool budgets, the error almost always stems from counting engineers instead of total staff viewers. The breakdown below isolates how much of Retool's monthly invoice comes from internal end users versus builders, alongside the exact annual dollar savings from switching Retool Team from monthly to annual billing."
+      ],
+      "table": {
+        "headers": [
+          "Scenario (b + u)",
+          "Retool Team: User Share",
+          "Retool Business: User Share",
+          "Team Annual Savings vs Monthly",
+          "UI Bakery Std Annual Savings vs Monthly"
+        ],
+        "rows": [
+          [
+            "2b + 5u",
+            "$25 of $45 (55.6%)",
+            "$75 of $175 (42.9%)",
+            "$9/mo ($108/yr)",
+            "$10/mo ($120/yr)"
+          ],
+          [
+            "3b + 20u",
+            "$100 of $130 (76.9%)",
+            "$300 of $450 (66.7%)",
+            "$26/mo ($312/yr)",
+            "$15/mo ($180/yr)"
+          ],
+          [
+            "5b + 50u",
+            "$250 of $300 (83.3%)",
+            "$750 of $1,000 (75.0%)",
+            "$60/mo ($720/yr)",
+            "$25/mo ($300/yr)"
+          ],
+          [
+            "10b + 100u",
+            "$500 of $600 (83.3%)",
+            "$1,500 of $2,000 (75.0%)",
+            "$120/mo ($1,440/yr)",
+            "$50/mo ($600/yr)"
+          ],
+          [
+            "20b + 250u",
+            "$1,250 of $1,450 (86.2%)",
+            "$3,750 of $4,750 (78.9%)",
+            "$290/mo ($3,480/yr)",
+            "$100/mo ($1,200/yr)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Retool Team annual billing saves 16.7% across every seat count; at 20b+250u that equals $3,480 per year.",
+        "UI Bakery Standard annual ($20 vs $25 monthly) saves 20.0% per builder seat.",
+        "Jet Admin saves 20.0% on Starter ($20 vs $25) and 15.7% on Growth ($75 vs $89) when paid annually.",
+        "Xano saves 14.1% on Launch ($85 vs $99) and 10.0% on Scale ($224 vs $249) when paid annually; Budibase Pro lists $299/mo on both annual and monthly cycles."
+      ]
+    },
+    {
+      "heading": "5. Backend Pairing & Clean-SPDX Open-Source Benchmarks",
+      "paragraphs": [
+        "Xano belongs to the no-code app builder category rather than pure admin panels, so teams rarely choose between Xano and Retool directly. Instead, procurement teams pair Xano ($85/mo Launch or $224/mo Scale annual) with a visual frontend like WeWeb ($20/mo Essential annual, $25/mo monthly) to create a combined API-and-frontend stack starting at $105/mo annual ($1,260/yr) on Launch or $244/mo annual ($2,928/yr) on Scale.",
+        "Once projected SaaS spend crosses $1,000–$2,000/mo (such as 5b+50u or 10b+100u on Retool Business), engineering teams commonly compare SaaS against self-hosted open-source tools. Below are the verified clean-SPDX internal-tool repositories tracked in GridAvocet's 19-repository audit (330,664 total stars)."
+      ],
+      "table": {
+        "headers": [
+          "Project (Repo)",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed",
+          "Procurement Note"
+        ],
+        "rows": [
+          [
+            "ToolJet (ToolJet/ToolJet)",
+            "AGPL-3.0",
+            "41,408",
+            "2026-12-25",
+            "Active; copyleft obligations apply if modified and served over a network"
+          ],
+          [
+            "Appsmith (appsmithorg/appsmith)",
+            "Apache-2.0",
+            "41,405",
+            "2026-12-25",
+            "Active; permissive license for internal hosting and modification"
+          ],
+          [
+            "Refine (refinedev/refine)",
+            "MIT",
+            "36,170",
+            "2026-09-10",
+            "Active React framework; zero license fee, requires frontend engineering"
+          ],
+          [
+            "Filament (filamentphp/filament)",
+            "MIT",
+            "32,779",
+            "2026-12-23",
+            "Active PHP/Laravel admin panel framework; permissive MIT license"
+          ],
+          [
+            "React Admin (marmelab/react-admin)",
+            "MIT",
+            "27,031",
+            "2026-12-23",
+            "Active React B2B admin framework; permissive MIT license"
+          ],
+          [
+            "ILLA Builder (illacloud/illa-builder)",
+            "Apache-2.0",
+            "12,377",
+            "2026-12-25",
+            "Active; permissive Apache-2.0 low-code internal builder"
+          ],
+          [
+            "Openblocks (openblocks-dev/openblocks)",
+            "AGPL-3.0",
+            "6,246",
+            "2023-10-19",
+            "No recent pushes since 2023; verify maintenance risk before adopting"
+          ],
+          [
+            "Lowdefy (lowdefy/lowdefy)",
+            "Apache-2.0",
+            "3,032",
+            "2026-12-23",
+            "Active YAML-driven internal tool builder; Apache-2.0 license"
+          ],
+          [
+            "Saltcorn (saltcorn/saltcorn)",
+            "MIT",
+            "2,104",
+            "2026-12-16",
+            "Active open-source database and internal app builder; MIT license"
+          ]
+        ]
+      },
+      "bullets": [
+        "Note on excluded NOASSERTION repositories: Budibase/budibase (28,491 stars, pushed 2026-12-23) and windmill-labs/windmill (19,248 stars, pushed 2026-12-25) returned NOASSERTION during automated SPDX probing and are excluded from GridAvocet's 19 clean-SPDX list. Legal teams should inspect repository license files directly before deploying self-hosted builds.",
+        "Open-source license fees are $0, but teams must still budget infrastructure hosting, backups, upgrades, and engineering maintenance time."
+      ]
+    },
+    {
+      "heading": "6. Pre-Purchase Checklist for Internal-Tool Budgets",
+      "paragraphs": [
+        "Before locking into a 12-month SaaS agreement, run a 30-day pilot on monthly billing or free tiers to measure exact builder and viewer counts. Use the checklist below to avoid surprise overages at renewal."
+      ],
+      "bullets": [
+        "Count active internal viewers honestly: include support, finance, and operations staff who only inspect records, because dual-seat tools charge for them every month.",
+        "Confirm flat-tier seat limits and add-on rates in writing: verify Jet Admin plan limits, UI Bakery's higher $35–$40/mo builder tier features, and Budibase Pro creator/user add-on prices before scaling past pilot size.",
+        "Separate backend compute from frontend seats: if pairing WeWeb ($20/mo Essential annual) with Xano ($85/mo Launch or $224/mo Scale annual), budget both invoices together and track API usage tiers.",
+        "Compare annual discounts against headcount certainty: lock in Retool Team annual (16.7% lower) or UI Bakery Standard annual (20.0% lower) only after seat demand stabilizes.",
+        "Review license metadata early if considering self-hosting: distinguish permissive MIT and Apache-2.0 projects (Appsmith, Refine, Filament, React Admin, ILLA Builder, Lowdefy, Saltcorn) from AGPL-3.0 (ToolJet) and NOASSERTION repos (Budibase, Windmill)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Retool stop being free, and how fast does dual-seat billing grow?",
+      "a": "Retool Free covers up to 5 users at $0. On Team annual ($10/builder + $5/internal user/mo), a 2b+5u team pays $45/mo ($540/yr), a 3b+20u team pays $130/mo ($1,560/yr), a 10b+100u team pays $600/mo ($7,200/yr), and a 20b+250u team pays $1,450/mo ($17,400/yr). On Business annual ($50/builder + $15/user/mo), those same teams reach $175, $450, $2,000, and $4,750 per month."
+    },
+    {
+      "q": "Why do UI Bakery and Jet Admin look much cheaper than Retool at 10b+100u?",
+      "a": "In our verified 2026 rate cards, UI Bakery bills per builder ($20/builder/mo annual on Standard, so 10 builders cost $200/mo) and Jet Admin publishes flat base tiers ($20/mo Starter, $75/mo Growth annual), whereas Retool bills both builders and internal end users. Before committing at 100+ users, confirm each vendor's published end-user caps, feature gates, and higher-tier pricing (such as UI Bakery's $35–$40/mo tiers)."
+    },
+    {
+      "q": "Is Budibase $299/mo total for unlimited users, and why is its repo excluded from clean-SPDX OSS?",
+      "a": "No. Budibase's cloud Business/Pro tier is listed up to $299/mo flat plus creator and user add-ons, so confirm exact add-on pricing directly on Budibase's pricing page. On GitHub, Budibase/budibase (28,491 stars) returned NOASSERTION during our automated SPDX license probe, which is why GridAvocet excludes it from the 19 clean-SPDX repositories pending direct legal review."
+    },
+    {
+      "q": "Should Xano be compared directly against Retool or paired with a visual frontend?",
+      "a": "Xano ($85/mo Launch or $224/mo Scale annual) is a backend and API platform rather than a pre-built internal admin grid. Teams typically pair it with a visual frontend such as WeWeb ($20/mo Essential annual), producing a combined base cost of $105/mo (Launch) or $244/mo (Scale) on annual billing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Retool Official Pricing",
+      "url": "https://retool.com/pricing"
+    },
+    {
+      "label": "UI Bakery Official Pricing",
+      "url": "https://uibakery.io/pricing"
+    },
+    {
+      "label": "Jet Admin Official Pricing",
+      "url": "https://www.jetadmin.io/pricing"
+    },
+    {
+      "label": "Budibase Official Pricing",
+      "url": "https://budibase.com/pricing/"
+    },
+    {
+      "label": "Xano Official Pricing",
+      "url": "https://www.xano.com/pricing/"
+    },
+    {
+      "label": "WeWeb Official Pricing",
+      "url": "https://www.weweb.io/pricing"
+    }
+  ]
+}

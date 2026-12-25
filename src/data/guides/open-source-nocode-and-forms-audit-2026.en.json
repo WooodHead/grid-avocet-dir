@@ -1,0 +1,240 @@
+{
+  "slug": "open-source-nocode-and-forms-audit-2026",
+  "title": "2026 Open-Source No-Code & Forms SPDX Audit",
+  "subtitle": "Complete audit of 19 clean-SPDX repositories (330,664 combined stars; 17 active + 2 archived) and 11 probed NOASSERTION projects excluded from the OSS tier.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and SPDX license reference only; NOT information-security certification, data-compliance advice, legal counsel, or engineering sign-off. Repository stars, pushed dates, and SPDX license tags reflect the 2026-12-25 GitHub audit snapshot.",
+  "sections": [
+    {
+      "heading": "Audit Totals & Snapshot Summary",
+      "paragraphs": [
+        "On 2026-12-25, GridAvocet audited 30 GitHub repositories spanning internal tool builders, no-code app builders, spreadsheet databases, and form frameworks. Only repositories returning a single clean SPDX license identifier enter the GridAvocet oss catalog tier.",
+        "Out of the 30 probed repositories, 19 passed clean-SPDX verification with an exact combined sum of 330,664 stars: 17 active non-archived repositories (266,182 stars) and 2 archived repositories (64,482 stars). The remaining 11 repositories returned NOASSERTION (222,831 stars combined) and are excluded from both the oss catalog tier and the 330,664 star total."
+      ],
+      "bullets": [
+        "Included clean-SPDX repositories: 19 total (330,664 combined stars).",
+        "Active non-archived clean-SPDX repositories: 17 (266,182 stars; 80.5% of included stars).",
+        "Archived clean-SPDX repositories: 2 (64,482 stars; 19.5% of included stars) — pocketbase/pocketbase (2026-10-26) and ohmyform/ohmyform (2024-10-31).",
+        "Excluded NOASSERTION repositories: 11 (222,831 stars; strictly excluded from the oss tier and from the 330,664 star total)."
+      ]
+    },
+    {
+      "heading": "SPDX License & Catalog Category Breakdown (19 Included Repos)",
+      "paragraphs": [
+        "Permissive licenses (MIT and Apache-2.0) account for 13 of the 19 included repositories and 263,460 of the 330,664 combined stars. Copyleft and source-disclosure licenses (AGPL-3.0, GPL-3.0, and OSL-3.0) account for the remaining 6 repositories and 67,204 stars."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repos",
+          "Combined Stars",
+          "License Group",
+          "Included Repositories"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "178,440",
+            "Permissive",
+            "pocketbase/pocketbase [ARCHIVED], refinedev/refine, filamentphp/filament, marmelab/react-admin, SoftwareBrothers/adminjs, surveyjs/survey-library, formkit/formkit, saltcorn/saltcorn"
+          ],
+          [
+            "Apache-2.0",
+            "5",
+            "85,020",
+            "Permissive",
+            "appsmithorg/appsmith, rjsf-team/react-jsonschema-form, illacloud/illa-builder, gristlabs/grist-core, lowdefy/lowdefy"
+          ],
+          [
+            "AGPL-3.0",
+            "4",
+            "59,659",
+            "Network copyleft",
+            "ToolJet/ToolJet, heyform/heyform, openblocks-dev/openblocks, ohmyform/ohmyform [ARCHIVED]"
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "5,216",
+            "Strong copyleft",
+            "mathesar-foundation/mathesar"
+          ],
+          [
+            "OSL-3.0",
+            "1",
+            "2,329",
+            "Reciprocal SaaS copyleft",
+            "formio/formio"
+          ]
+        ]
+      },
+      "bullets": [
+        "internal-tools (9 repos): ToolJet, Appsmith, Refine, Filament, React Admin, ILLA Builder, AdminJS, Openblocks, and Lowdefy.",
+        "form-builders (6 repos): react-jsonschema-form, HeyForm, SurveyJS, FormKit, OhMyForm [ARCHIVED], and Form.io.",
+        "nocode-app-builders (2 repos): PocketBase [ARCHIVED] and Saltcorn.",
+        "spreadsheet-databases (2 repos): Grist and Mathesar."
+      ]
+    },
+    {
+      "heading": "All 19 Clean-SPDX Repositories (Exact Sum = 330,664 Stars)",
+      "paragraphs": [
+        "The table below lists every single clean-SPDX repository in the GridAvocet oss tier, sorted by GitHub star count as of 2026-12-25. Both archived repositories remain labeled [ARCHIVED] so buyers do not mistake historical star popularity for active maintenance."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Product & Slug",
+          "Category",
+          "SPDX License",
+          "Stars",
+          "Last Pushed",
+          "Status"
+        ],
+        "rows": [
+          ["pocketbase/pocketbase", "PocketBase (pocketbase-oss)", "nocode-app-builders", "MIT", "61,603", "2026-10-26", "[ARCHIVED]"],
+          ["ToolJet/ToolJet", "ToolJet (tooljet-oss)", "internal-tools", "AGPL-3.0", "41,408", "2026-12-25", "Active"],
+          ["appsmithorg/appsmith", "Appsmith (appsmith-oss)", "internal-tools", "Apache-2.0", "41,405", "2026-12-25", "Active"],
+          ["refinedev/refine", "Refine (refine-oss)", "internal-tools", "MIT", "36,170", "2026-09-10", "Active"],
+          ["filamentphp/filament", "Filament (filament-oss)", "internal-tools", "MIT", "32,779", "2026-12-23", "Active"],
+          ["marmelab/react-admin", "React Admin (react-admin-oss)", "internal-tools", "MIT", "27,031", "2026-12-23", "Active"],
+          ["rjsf-team/react-jsonschema-form", "react-jsonschema-form (rjsf-oss)", "form-builders", "Apache-2.0", "15,956", "2026-12-18", "Active"],
+          ["illacloud/illa-builder", "ILLA Builder (illa-oss)", "internal-tools", "Apache-2.0", "12,377", "2026-12-25", "Active"],
+          ["gristlabs/grist-core", "Grist (grist-oss)", "spreadsheet-databases", "Apache-2.0", "12,250", "2026-12-25", "Active"],
+          ["heyform/heyform", "HeyForm (heyform-oss)", "form-builders", "AGPL-3.0", "9,126", "2026-12-25", "Active"],
+          ["SoftwareBrothers/adminjs", "AdminJS (adminjs-oss)", "internal-tools", "MIT", "9,005", "2025-07-15", "Active (no 2026 push)"],
+          ["openblocks-dev/openblocks", "Openblocks (openblocks-oss)", "internal-tools", "AGPL-3.0", "6,246", "2023-10-19", "Active (no 2026 push)"],
+          ["mathesar-foundation/mathesar", "Mathesar (mathesar-oss)", "spreadsheet-databases", "GPL-3.0", "5,216", "2026-12-24", "Active"],
+          ["surveyjs/survey-library", "SurveyJS (surveyjs-oss)", "form-builders", "MIT", "4,953", "2026-12-25", "Active"],
+          ["formkit/formkit", "FormKit (formkit-oss)", "form-builders", "MIT", "4,795", "2026-11-24", "Active"],
+          ["lowdefy/lowdefy", "Lowdefy (lowdefy-oss)", "internal-tools", "Apache-2.0", "3,032", "2026-12-23", "Active"],
+          ["ohmyform/ohmyform", "OhMyForm (ohmyform-oss)", "form-builders", "AGPL-3.0", "2,879", "2024-10-31", "[ARCHIVED]"],
+          ["formio/formio", "Form.io (formio-oss)", "form-builders", "OSL-3.0", "2,329", "2026-11-18", "Active"],
+          ["saltcorn/saltcorn", "Saltcorn (saltcorn-oss)", "nocode-app-builders", "MIT", "2,104", "2026-12-16", "Active"]
+        ]
+      }
+    },
+    {
+      "heading": "Archived & Stale Repository Watchlist",
+      "paragraphs": [
+        "Star counts accumulate over a project's lifetime and never shrink when maintainers step away. Reading push dates alongside archive flags prevents teams from starting greenfield builds on frozen code."
+      ],
+      "bullets": [
+        "pocketbase/pocketbase [ARCHIVED] (MIT, 61,603 stars, last pushed 2026-10-26): Represents the single largest star count in the 19-repo tier, yet is archived on GitHub. Teams adopting it must plan for internal maintenance or an actively maintained fork.",
+        "ohmyform/ohmyform [ARCHIVED] (AGPL-3.0, 2,879 stars, last pushed 2024-10-31): Archived with no pushes since late 2024. Active clean-SPDX form alternatives include heyform/heyform (AGPL-3.0, 2026-12-25), rjsf-team/react-jsonschema-form (Apache-2.0), surveyjs/survey-library (MIT), and formkit/formkit (MIT).",
+        "openblocks-dev/openblocks (AGPL-3.0, 6,246 stars, last pushed 2023-10-19): Not archived on GitHub, but no commits were pushed in over three years. Check community forks before running it in production.",
+        "SoftwareBrothers/adminjs (MIT, 9,005 stars, last pushed 2025-07-15): Not archived, but no push recorded during 2026; verify dependency compatibility before upgrading Node.js stacks."
+      ]
+    },
+    {
+      "heading": "All 11 Probed NOASSERTION Repositories (Excluded from OSS Tier)",
+      "paragraphs": [
+        "Eleven high-profile repositories probed on 2026-12-25 returned NOASSERTION from the GitHub License API. Their combined 222,831 stars are tracked strictly outside the GridAvocet oss catalog tier and are NOT added to the 330,664 clean-SPDX total."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "GitHub License",
+          "Stars",
+          "Last Pushed",
+          "Separate GridAvocet Catalog Status"
+        ],
+        "rows": [
+          ["nocodb/nocodb", "NOASSERTION", "65,823", "2026-12-23", "Priced SaaS entry (nocodb, Plus $12/seat/mo)"],
+          ["directus/directus", "NOASSERTION", "39,449", "2026-12-22", "Quote-only cloud entry (directus-cloud)"],
+          ["Budibase/budibase", "NOASSERTION", "28,491", "2026-12-23", "Priced SaaS entry (budibase, Pro $299/mo)"],
+          ["teableio/teable", "NOASSERTION", "22,130", "2026-12-25", "Quote-only entry (teable)"],
+          ["windmill-labs/windmill", "NOASSERTION", "19,248", "2026-12-25", "Not listed in catalog"],
+          ["amplication/amplication", "NOASSERTION", "16,006", "2026-06-30", "Not listed in catalog"],
+          ["formbricks/formbricks", "NOASSERTION", "13,443", "2026-12-25", "Quote-only entry (formbricks)"],
+          ["rowyio/rowy", "NOASSERTION", "6,840", "2024-11-23", "Not listed in catalog"],
+          ["bram2w/baserow", "NOASSERTION", "6,600", "2026-12-24", "Priced SaaS entry (baserow, Premium $10/user/mo)"],
+          ["JHumanJ/OpnForm", "NOASSERTION", "4,084", "2026-12-23", "Quote-only entry (opnform)"],
+          ["seatable/seatable", "NOASSERTION", "717", "2025-11-12", "Quote-only entry (seatable)"]
+        ]
+      }
+    },
+    {
+      "heading": "Why NOASSERTION Projects Are Excluded from the OSS Catalog Tier",
+      "paragraphs": [
+        "GitHub emits NOASSERTION whenever automated SPDX detection cannot map a repository's LICENSE file cleanly to a single standard open-source license identifier. Common causes include dual commercial/community licensing, open-core repositories containing restricted enterprise directories, or custom source-available clauses."
+      ],
+      "bullets": [
+        "Avoiding misleading $0 open-source labels: Labeling a dual-licensed or enterprise-restricted codebase as unrestricted $0 open source exposes buyers to unexpected commercial triggers at scale.",
+        "Reproducible catalog totals: Keeping the oss tier strictly to verified single-SPDX projects preserves an exact, auditable total of 19 repositories and 330,664 stars.",
+        "NOASSERTION is not a ban or legal verdict: Well-known products like nocodb/nocodb, directus/directus, Budibase/budibase, teableio/teable, formbricks/formbricks, and bram2w/baserow maintain active 2026 repositories, and several have separate cloud SaaS entries in GridAvocet.",
+        "Manual review required before self-hosting: Legal and procurement teams should inspect the exact LICENSE text, EE folder exclusions, and commercial usage thresholds directly inside each repository before production deployment."
+      ]
+    },
+    {
+      "heading": "Self-Hosting Decisions & Cloud SaaS Benchmarks",
+      "paragraphs": [
+        "A $0 software license removes recurring vendor seat fees, not total cost of ownership. Self-hosting still requires compute, managed Postgres or SQLite backups, TLS, upgrades, SSO wiring, and on-call engineering hours."
+      ],
+      "bullets": [
+        "Permissive internal-tool builds: appsmithorg/appsmith (Apache-2.0, 41,405 stars), refinedev/refine (MIT, 36,170), filamentphp/filament (MIT, 32,779), marmelab/react-admin (MIT, 27,031), illacloud/illa-builder (Apache-2.0, 12,377), and lowdefy/lowdefy (Apache-2.0, 3,032) minimize copyleft obligations for proprietary internal software.",
+        "Copyleft review before SaaS redistribution: ToolJet/ToolJet (AGPL-3.0), heyform/heyform (AGPL-3.0), mathesar-foundation/mathesar (GPL-3.0), and formio/formio (OSL-3.0) carry source-disclosure obligations if you modify and distribute or offer network services under covered terms. Have counsel verify applicability.",
+        "Managed SaaS reference points: When ops hours exceed license savings, verified 2026 cloud rate cards include Baserow Premium ($10/user/mo annual), NocoDB Plus ($12/seat/mo), Retool Team ($10/builder + $5/internal user/mo annual), and Budibase Pro ($299/mo flat cloud tier)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the exact combined GitHub star count of the 19 clean-SPDX repositories in GridAvocet?",
+      "a": "The 19 clean-SPDX repositories total exactly 330,664 GitHub stars as of 2026-12-25: 17 active non-archived repositories account for 266,182 stars, and 2 archived repositories (pocketbase/pocketbase at 61,603 and ohmyform/ohmyform at 2,879) account for 64,482 stars."
+    },
+    {
+      "q": "Why are nocodb/nocodb, directus/directus, Budibase/budibase, teableio/teable, and bram2w/baserow excluded from the oss tier?",
+      "a": "All five returned NOASSERTION from the GitHub License API during the 2026-12-25 audit, meaning GitHub could not verify a single standard SPDX identifier. GridAvocet excludes all 11 NOASSERTION repositories (222,831 combined stars) from the oss tier and from the 330,664 star total to avoid misstating dual-licensed or open-core obligations."
+    },
+    {
+      "q": "Are pocketbase/pocketbase and ohmyform/ohmyform still actively maintained?",
+      "a": "No. Both are marked [ARCHIVED] on GitHub as of 2026-12-25: pocketbase/pocketbase was last pushed on 2026-10-26 (61,603 stars, MIT) and ohmyform/ohmyform was last pushed on 2024-10-31 (2,879 stars, AGPL-3.0). They remain in the clean-SPDX total strictly because their SPDX identifiers are clean, but buyers must account for archive status."
+    },
+    {
+      "q": "Which clean-SPDX repositories have no commits pushed during 2026?",
+      "a": "Three of the 19 repositories had no push recorded in 2026: ohmyform/ohmyform (2024-10-31, [ARCHIVED]), SoftwareBrothers/adminjs (2025-07-15, not archived), and openblocks-dev/openblocks (2023-10-19, not archived)."
+    },
+    {
+      "q": "Does MIT or Apache-2.0 eliminate all legal review before self-hosting?",
+      "a": "No. Clean SPDX metadata only confirms the primary top-level license detected by GitHub. Teams should still review notice requirements, trademark rules, optional paid enterprise plugins, and third-party dependencies before production rollout."
+    }
+  ],
+  "sources": [
+    { "label": "GridAvocet Directory", "url": "https://gridavocet.windseed.app" },
+    { "label": "pocketbase/pocketbase (MIT, [ARCHIVED])", "url": "https://github.com/pocketbase/pocketbase" },
+    { "label": "ToolJet/ToolJet (AGPL-3.0)", "url": "https://github.com/ToolJet/ToolJet" },
+    { "label": "appsmithorg/appsmith (Apache-2.0)", "url": "https://github.com/appsmithorg/appsmith" },
+    { "label": "refinedev/refine (MIT)", "url": "https://github.com/refinedev/refine" },
+    { "label": "filamentphp/filament (MIT)", "url": "https://github.com/filamentphp/filament" },
+    { "label": "marmelab/react-admin (MIT)", "url": "https://github.com/marmelab/react-admin" },
+    { "label": "rjsf-team/react-jsonschema-form (Apache-2.0)", "url": "https://github.com/rjsf-team/react-jsonschema-form" },
+    { "label": "illacloud/illa-builder (Apache-2.0)", "url": "https://github.com/illacloud/illa-builder" },
+    { "label": "gristlabs/grist-core (Apache-2.0)", "url": "https://github.com/gristlabs/grist-core" },
+    { "label": "heyform/heyform (AGPL-3.0)", "url": "https://github.com/heyform/heyform" },
+    { "label": "SoftwareBrothers/adminjs (MIT)", "url": "https://github.com/SoftwareBrothers/adminjs" },
+    { "label": "openblocks-dev/openblocks (AGPL-3.0)", "url": "https://github.com/openblocks-dev/openblocks" },
+    { "label": "mathesar-foundation/mathesar (GPL-3.0)", "url": "https://github.com/mathesar-foundation/mathesar" },
+    { "label": "surveyjs/survey-library (MIT)", "url": "https://github.com/surveyjs/survey-library" },
+    { "label": "formkit/formkit (MIT)", "url": "https://github.com/formkit/formkit" },
+    { "label": "lowdefy/lowdefy (Apache-2.0)", "url": "https://github.com/lowdefy/lowdefy" },
+    { "label": "ohmyform/ohmyform (AGPL-3.0, [ARCHIVED])", "url": "https://github.com/ohmyform/ohmyform" },
+    { "label": "formio/formio (OSL-3.0)", "url": "https://github.com/formio/formio" },
+    { "label": "saltcorn/saltcorn (MIT)", "url": "https://github.com/saltcorn/saltcorn" },
+    { "label": "nocodb/nocodb (NOASSERTION)", "url": "https://github.com/nocodb/nocodb" },
+    { "label": "directus/directus (NOASSERTION)", "url": "https://github.com/directus/directus" },
+    { "label": "Budibase/budibase (NOASSERTION)", "url": "https://github.com/Budibase/budibase" },
+    { "label": "teableio/teable (NOASSERTION)", "url": "https://github.com/teableio/teable" },
+    { "label": "windmill-labs/windmill (NOASSERTION)", "url": "https://github.com/windmill-labs/windmill" },
+    { "label": "amplication/amplication (NOASSERTION)", "url": "https://github.com/amplication/amplication" },
+    { "label": "formbricks/formbricks (NOASSERTION)", "url": "https://github.com/formbricks/formbricks" },
+    { "label": "rowyio/rowy (NOASSERTION)", "url": "https://github.com/rowyio/rowy" },
+    { "label": "bram2w/baserow (NOASSERTION)", "url": "https://github.com/bram2w/baserow" },
+    { "label": "JHumanJ/OpnForm (NOASSERTION)", "url": "https://github.com/JHumanJ/OpnForm" },
+    { "label": "seatable/seatable (NOASSERTION)", "url": "https://github.com/seatable/seatable" },
+    { "label": "NocoDB Cloud Pricing", "url": "https://nocodb.com/pricing" },
+    { "label": "Baserow Cloud Pricing", "url": "https://baserow.io/pricing" },
+    { "label": "Budibase Cloud Pricing", "url": "https://budibase.com/pricing/" },
+    { "label": "Retool Pricing", "url": "https://retool.com/pricing" }
+  ]
+}

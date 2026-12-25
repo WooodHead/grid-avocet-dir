@@ -1,0 +1,435 @@
+{
+  "slug": "nocode-apps-and-client-portals-pricing-2026",
+  "title": "2026 No-Code App Builders & Client Portals Pricing Guide",
+  "subtitle": "Side-by-side 2026 rate cards and scaling math across Softr, Glide, Bubble, FlutterFlow, WeWeb, Adalo, Knack, Caspio, Noloco, Stacker, and miniExtensions.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and SPDX license reference only; NOT information-security certification, data-compliance advice, or engineering sign-off. Always verify live user limits, record quotas, credit caps, and renewal terms directly on each vendor's pricing page.",
+  "sections": [
+    {
+      "heading": "1. 11-Platform Verified 2026 Rate Card",
+      "paragraphs": [
+        "Across GridAvocet's 173 tracked platforms, 38 sit in no-code app builders and 34 sit in client portals. External-facing apps introduce a pricing choice that differs from internal admin panels: flat workspace tiers versus per-builder seats versus extra-seat add-ons.",
+        "The table below consolidates the 11 verified 2026 SaaS rate cards covered in this guide—Softr, Glide, Bubble, FlutterFlow, WeWeb, Adalo, Knack, Caspio, Noloco, Stacker, and miniExtensions—along with billing model and free-tier availability."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category & Billing Model",
+          "Free Tier",
+          "Entry Paid (Annual / Monthly)",
+          "Higher Published Tiers (Annual / Monthly)"
+        ],
+        "rows": [
+          [
+            "Softr",
+            "Client portals · Flat tier",
+            "$0",
+            "Basic: $19/mo annual",
+            "Pro: $99 annual ($119 monthly); Business: $329 annual"
+          ],
+          [
+            "Glide",
+            "No-code apps · Flat tier",
+            "$0 (2 members)",
+            "Basic: $25/mo annual ($25 monthly, 100 credits)",
+            "Plus: $50/mo; Pro: $125/mo"
+          ],
+          [
+            "Bubble",
+            "No-code apps · Flat tier",
+            "$0 (Web Free)",
+            "Starter: $32/mo annual ($39 monthly)",
+            "Growth: $119/mo annual; Team: $349/mo annual"
+          ],
+          [
+            "FlutterFlow",
+            "No-code apps · Per builder",
+            "$0",
+            "Standard: $29/mo annual ($39 monthly)",
+            "Pro: $60/mo annual ($80 monthly)"
+          ],
+          [
+            "WeWeb",
+            "No-code apps · Flat tier",
+            "$0",
+            "Essential: $20/mo annual ($25 monthly)",
+            "Verify workspace scaling tiers directly with vendor"
+          ],
+          [
+            "Adalo",
+            "No-code apps · Flat tier",
+            "$0",
+            "Starter: $52/mo annual ($624/yr, $65 monthly)",
+            "Team/Business up to $200/mo"
+          ],
+          [
+            "Knack",
+            "No-code apps · Flat tier (commercial)",
+            "None listed",
+            "Starter: $49/mo annual ($59 monthly)",
+            "Higher record tiers: $110–$300/mo"
+          ],
+          [
+            "Caspio",
+            "No-code apps · Flat tier (commercial)",
+            "None listed",
+            "Explore: $270/mo annual ($300 monthly)",
+            "Build: $540/mo annual ($600 monthly)"
+          ],
+          [
+            "Noloco",
+            "No-code apps · Flat + seat add-on",
+            "$0",
+            "Starter: $65/mo annual ($79 monthly)",
+            "+$5–$6 per extra seat"
+          ],
+          [
+            "Stacker",
+            "No-code apps · Flat tier (commercial)",
+            "None listed",
+            "Starter: $79/mo annual ($79 monthly)",
+            "Published flat tiers: $79, $179, and $349/mo"
+          ],
+          [
+            "miniExtensions",
+            "No-code apps · Flat tier",
+            "$0",
+            "Essential: $19/mo annual ($29 monthly)",
+            "Pro: $69/$89; Business: $149/$189"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. Client Portals: Flat Tiers vs Extra-Seat Add-Ons",
+      "paragraphs": [
+        "Agencies, consultancies, and operations teams building customer or vendor portals typically evaluate Softr, Stacker, miniExtensions, and Noloco side by side. Softr, Stacker, and miniExtensions publish tiered flat workspace rates, whereas Noloco pairs a $65/mo annual Starter base ($79/mo monthly) with extra-seat charges of $5–$6 per additional seat.",
+        "Annual billing creates meaningful variance across these four vendors: Softr gives 2 months off yearly (Pro drops from $119 to $99/mo, saving 16.8%), miniExtensions trims Essential by 34.5% ($19 vs $29), and Noloco trims Starter by 17.7% ($65 vs $79). Stacker lists the same $79/mo rate on both Starter annual and monthly billing in our snapshot."
+      ],
+      "table": {
+        "headers": [
+          "Portal Platform",
+          "Entry Plan (12-mo Annual)",
+          "Mid Plan (Annual)",
+          "Top Listed Plan (Annual)",
+          "Annual vs Monthly Savings (Verified)"
+        ],
+        "rows": [
+          [
+            "Softr",
+            "Basic $19/mo ($228/yr)",
+            "Pro $99/mo ($1,188/yr)",
+            "Business $329/mo ($3,948/yr)",
+            "Pro: $20/mo (16.8% off; 2 months off yearly)"
+          ],
+          [
+            "Stacker",
+            "Starter $79/mo ($948/yr)",
+            "$179/mo tier ($2,148/yr)",
+            "$349/mo tier ($4,188/yr)",
+            "Starter: $0/mo (0.0% listed difference)"
+          ],
+          [
+            "miniExtensions",
+            "Essential $19/mo ($228/yr)",
+            "Pro $69/mo ($828/yr)",
+            "Business $149/mo ($1,788/yr)",
+            "Essential 34.5% · Pro 22.5% · Business 21.2%"
+          ],
+          [
+            "Noloco",
+            "Starter $65/mo ($780/yr)",
+            "+$5/extra seat annual",
+            "+$6/extra seat monthly",
+            "Starter: $14/mo (17.7% off)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Note on Noloco included seats: our verified snapshot does not record how many seats come bundled in Starter ($65/mo annual). Always verify included base seats before comparing against Softr Pro ($99/mo) or Stacker ($79/mo).",
+        "At $19/mo annual, Softr Basic and miniExtensions Essential tie as the lowest published entry prices in this portal group, though miniExtensions primarily targets Airtable extension workflows.",
+        "Softr Business ($329/mo annual) and Stacker's top flat tier ($349/mo) land within $20/mo of each other."
+      ]
+    },
+    {
+      "heading": "3. Web Apps: All-in-One Tiers vs Paired Frontend + Backend Stacks",
+      "paragraphs": [
+        "For full web applications, buyers face an architectural pricing choice: all-in-one plans (Bubble or Glide) versus pairing a visual frontend (WeWeb) with a dedicated API backend (Xano). Bubble bundles web hosting and database in flat tiers ($32 Starter, $119 Growth, $349 Team annual, up to 20% off yearly), while Glide starts free for 2 members and steps through Basic ($25/mo, 100 credits), Plus ($50/mo), and Pro ($125/mo).",
+        "Pairing WeWeb ($20/mo Essential annual, $25/mo monthly) with Xano ($85/mo Launch or $224/mo Scale annual) produces two separate invoices, yet stays price-competitive with Bubble's Growth and Team tiers while keeping backend APIs portable."
+      ],
+      "table": {
+        "headers": [
+          "Web App Stack",
+          "Monthly Cost (Annual Billing)",
+          "12-Month Commitment",
+          "Monthly Billing Cost",
+          "Key Billing Notes"
+        ],
+        "rows": [
+          [
+            "Glide Basic",
+            "$25/mo",
+            "$300/yr",
+            "$25/mo",
+            "Includes 100 credits; Free plan covers 2 members"
+          ],
+          [
+            "Glide Plus / Pro",
+            "$50 / $125/mo",
+            "$600 / $1,500/yr",
+            "Verify monthly quote",
+            "Higher credit/feature allowances vs Basic"
+          ],
+          [
+            "Bubble Starter",
+            "$32/mo",
+            "$384/yr",
+            "$39/mo",
+            "Saves $7/mo (17.9%) on annual billing"
+          ],
+          [
+            "Bubble Growth",
+            "$119/mo",
+            "$1,428/yr",
+            "Up to 20% off yearly",
+            "All-in-one mid-tier web app plan"
+          ],
+          [
+            "Bubble Team",
+            "$349/mo",
+            "$4,188/yr",
+            "Up to 20% off yearly",
+            "All-in-one upper listed web app tier"
+          ],
+          [
+            "WeWeb Essential + Xano Launch",
+            "$105/mo ($20 + $85)",
+            "$1,260/yr",
+            "$124/mo ($25 + $99)",
+            "Saves $19/mo (15.3%) annually; two vendor invoices"
+          ],
+          [
+            "WeWeb Essential + Xano Scale",
+            "$244/mo ($20 + $224)",
+            "$2,928/yr",
+            "$274/mo ($25 + $249)",
+            "Saves $30/mo (10.9%) annually; $105/mo below Bubble Team"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Mobile & Database App Builders: Per-Builder vs Flat Tiers",
+      "paragraphs": [
+        "Teams building native mobile apps or record-heavy operational databases generally shortlist FlutterFlow, Adalo, Knack, or Caspio. Notice the sharp billing split: FlutterFlow charges per builder ($29 Standard / $60 Pro annual), whereas Adalo ($52 Starter, up to $200 Team/Business), Knack ($49 Starter, $110–$300 higher record tiers), and Caspio ($270 Explore, $540 Build annual) publish flat commercial or freemium tiers.",
+        "FlutterFlow offers the largest annual billing discount percentage in this group (25.6% off Standard at $29 vs $39, and 25.0% off Pro at $60 vs $80), yet adding multiple developers pushes total spend above flat-tier competitors quickly."
+      ],
+      "table": {
+        "headers": [
+          "Builder Count",
+          "FlutterFlow Std Annual ($29/b)",
+          "FlutterFlow Std Monthly ($39/b)",
+          "FlutterFlow Pro Annual ($60/b)",
+          "FlutterFlow Pro Monthly ($80/b)",
+          "Flat-Tier Reference Anchors (Annual)"
+        ],
+        "rows": [
+          [
+            "1 builder",
+            "$29/mo ($348/yr)",
+            "$39/mo",
+            "$60/mo ($720/yr)",
+            "$80/mo",
+            "Knack $49 · Adalo $52 · Caspio $270"
+          ],
+          [
+            "2 builders",
+            "$58/mo ($696/yr)",
+            "$78/mo",
+            "$120/mo ($1,440/yr)",
+            "$160/mo",
+            "Knack $49 · Adalo $52 · Caspio $270"
+          ],
+          [
+            "3 builders",
+            "$87/mo ($1,044/yr)",
+            "$117/mo",
+            "$180/mo ($2,160/yr)",
+            "$240/mo",
+            "Knack $110–$300 · Adalo up to $200"
+          ],
+          [
+            "5 builders",
+            "$145/mo ($1,740/yr)",
+            "$195/mo",
+            "$300/mo ($3,600/yr)",
+            "$400/mo",
+            "Caspio Explore $270 · Build $540"
+          ],
+          [
+            "10 builders",
+            "$290/mo ($3,480/yr)",
+            "$390/mo",
+            "$600/mo ($7,200/yr)",
+            "$800/mo",
+            "Caspio Explore $270 · Build $540"
+          ],
+          [
+            "20 builders",
+            "$580/mo ($6,960/yr)",
+            "$780/mo",
+            "$1,200/mo ($14,400/yr)",
+            "$1,600/mo",
+            "Caspio Build $540 (flat base tier)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Knack and Caspio are both commercial-only (no free tier listed in our snapshot). Knack serves budget-conscious database apps from $49/mo annual ($59 monthly), while Caspio starts at $270/mo annual ($300 monthly) and steps up to $540/mo annual ($600 monthly) on Build.",
+        "Adalo Starter costs $624/yr on annual billing ($52/mo vs $65/mo monthly, saving 20.0%), with Team/Business plans listed up to $200/mo."
+      ]
+    },
+    {
+      "heading": "5. Scaling Matrix (2b+5u to 20b+250u) & Open-Source Alternatives",
+      "paragraphs": [
+        "To compare app builders and client portals directly against internal-tool guides, the table below maps the four benchmark staffing profiles: 2b+5u, 3b+20u, 10b+100u, and 20b+250u. All annual USD amounts reflect base rates from our verified 2026 snapshot.",
+        "Critical note for Noloco: because our snapshot does not state how many seats are included inside Starter ($65/mo annual), the Noloco column prints the conservative upper-bound formula ($65 + $5 × every user counted as an extra seat). Actual bills will be lower by $5 × the number of included Starter seats."
+      ],
+      "table": {
+        "headers": [
+          "Scenario (b + u)",
+          "Softr Pro / Biz (Base Annual)",
+          "Stacker Flat (Base Annual)",
+          "Bubble Growth / Team (Annual)",
+          "FlutterFlow Std ($29/b Annual)",
+          "Noloco Upper Bound ($65 + $5×u)*",
+          "Caspio Explore / Build (Annual)"
+        ],
+        "rows": [
+          [
+            "2b + 5u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$58/mo",
+            "$90/mo (if all 5 extra)",
+            "$270 / $540"
+          ],
+          [
+            "3b + 20u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$87/mo",
+            "$165/mo (if all 20 extra)",
+            "$270 / $540"
+          ],
+          [
+            "10b + 100u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$290/mo",
+            "$565/mo (if all 100 extra)",
+            "$270 / $540"
+          ],
+          [
+            "20b + 250u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$580/mo",
+            "$1,315/mo (if all 250 extra)",
+            "$270 / $540"
+          ]
+        ]
+      },
+      "bullets": [
+        "*Flat-tier base columns (Softr, Stacker, Bubble, Caspio) reflect published base plans only; verify exact external-user, record, or traffic caps for 100–250+ active users.",
+        "Open-source checks from GridAvocet's 19 clean-SPDX audit: Saltcorn (MIT, 2,104 stars, pushed 2026-12-16) and Lowdefy (Apache-2.0, 3,032 stars, pushed 2026-12-23) remain actively maintained. PocketBase (MIT, 61,603 stars, last pushed 2026-10-26) is marked ARCHIVED in our snapshot—factor that maintenance status carefully before starting new production apps.",
+        "Note on excluded NOASSERTION repository: directus/directus (39,449 stars, pushed 2026-12-22) returned NOASSERTION during SPDX probing and is excluded from the 19 clean-SPDX list; legal teams should inspect its repository license text directly."
+      ]
+    },
+    {
+      "heading": "6. Selection & Renewal Checklist for App & Portal Buyers",
+      "paragraphs": [
+        "Most cost overruns in no-code apps happen when a team outgrows a hidden non-seat quota (credits, record counts, or external logins) halfway through an annual contract. Walk through these five checks before approving purchase orders."
+      ],
+      "bullets": [
+        "Match pricing structure to user type: flat portal plans (Softr, Stacker, miniExtensions) help predict cost when external clients outnumber builders; confirm Noloco's included seat allowance before pricing wide client rosters.",
+        "Budget backend APIs alongside visual frontends: WeWeb Essential ($20/mo) looks low alone, so always compare WeWeb + Xano ($105/mo Launch or $244/mo Scale annual) against Bubble Growth ($119/mo) or Team ($349/mo).",
+        "Audit usage quotas before locking annual billing: check Glide's 100-credit Basic allocation and Knack's higher record tiers ($110–$300/mo) against real monthly volume.",
+        "Capture verified annual discounts once scope stabilizes: FlutterFlow Standard (25.6% off), miniExtensions Essential (34.5% off), Adalo Starter (20.0% off), WeWeb Essential (20.0% off), Noloco Starter (17.7% off), Knack Starter (16.9% off), Softr Pro (16.8% off), and Caspio Explore/Build (10.0% off).",
+        "Verify vendor compliance terms independently: GridAvocet rate cards record published pricing only and do not constitute security certification or engineering sign-off."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which client portal is easiest to budget across Softr, Stacker, miniExtensions, and Noloco?",
+      "a": "Softr ($19 Basic, $99 Pro, $329 Business annual), Stacker ($79, $179, $349 flat), and miniExtensions ($19 Essential, $69 Pro, $149 Business annual) publish flat workspace tiers, making base budgets predictable. Noloco starts at $65/mo annual ($79 monthly) plus $5–$6 per extra seat, so teams should confirm included base seats and projected external logins before choosing Noloco for wide portals."
+    },
+    {
+      "q": "Is Bubble cheaper than pairing WeWeb with Xano?",
+      "a": "At entry scale, Bubble Starter ($32/mo annual, $384/yr) is well below WeWeb Essential + Xano Launch ($105/mo annual, $1,260/yr). At mid-scale, WeWeb + Xano Launch ($105/mo) undercuts Bubble Growth ($119/mo) by $14/mo ($168/yr). At upper published tiers, WeWeb + Xano Scale ($244/mo) sits $105/mo ($1,260/yr) below Bubble Team ($349/mo), though it involves managing two vendor bills."
+    },
+    {
+      "q": "How does FlutterFlow compare with Adalo for small vs larger app teams?",
+      "a": "For 1 builder, FlutterFlow Standard ($29/mo annual, $348/yr) undercuts Adalo Starter ($52/mo annual, $624/yr) by $23/mo ($276/yr). At 2 builders, FlutterFlow Standard ($58/mo) passes Adalo Starter ($52/mo). At 5 builders, FlutterFlow Pro ($300/mo annual) exceeds Adalo's listed Team/Business ceiling (up to $200/mo)."
+    },
+    {
+      "q": "When should teams consider Knack or Caspio—and what about PocketBase?",
+      "a": "Neither Knack nor Caspio lists a free tier; Knack ($49/mo annual starter, higher record tiers $110–$300/mo) suits SMB database applications, while Caspio ($270/mo Explore, $540/mo Build annual) sits in a higher commercial bracket. Teams eyeing PocketBase (MIT, 61,603 stars) should note it is marked ARCHIVED as of 2026-10-26 in our snapshot, making active projects like Saltcorn (MIT) or Lowdefy (Apache-2.0) safer starting points for new self-hosted builds."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Softr Official Pricing",
+      "url": "https://www.softr.io/pricing"
+    },
+    {
+      "label": "Glide Official Pricing",
+      "url": "https://www.glideapps.com/pricing"
+    },
+    {
+      "label": "Bubble Official Pricing",
+      "url": "https://bubble.io/pricing"
+    },
+    {
+      "label": "FlutterFlow Official Pricing",
+      "url": "https://www.flutterflow.io/pricing"
+    },
+    {
+      "label": "WeWeb Official Pricing",
+      "url": "https://www.weweb.io/pricing"
+    },
+    {
+      "label": "Xano Official Pricing",
+      "url": "https://www.xano.com/pricing/"
+    },
+    {
+      "label": "Adalo Official Pricing",
+      "url": "https://www.adalo.com/pricing"
+    },
+    {
+      "label": "Knack Official Pricing",
+      "url": "https://www.knack.com/pricing"
+    },
+    {
+      "label": "Caspio Official Pricing",
+      "url": "https://www.caspio.com/pricing/"
+    },
+    {
+      "label": "Noloco Official Pricing",
+      "url": "https://noloco.io/pricing"
+    },
+    {
+      "label": "Stacker Official Pricing",
+      "url": "https://www.stackerhq.com/pricing"
+    },
+    {
+      "label": "miniExtensions Official Pricing",
+      "url": "https://miniextensions.com/pricing/"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "slug": "nocode-apps-and-client-portals-pricing-2026",
+  "title": "2026 无代码应用构建与客户门户定价指南",
+  "subtitle": "横向对比 Softr、Glide、Bubble、FlutterFlow、WeWeb、Adalo、Knack、Caspio、Noloco、Stacker 与 miniExtensions 的 2026 公开价格与扩招费用。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本页面仅提供公开软件定价与 SPDX 开源许可信息参考，不构成信息安全认证、数据合规意见或工程签字审核建议。采购前请到各厂商官网核实最新用户上限、记录配额、积分额度与续费条款。",
+  "sections": [
+    {
+      "heading": "1. 11 款平台 2026 已核验价目总表",
+      "paragraphs": [
+        "在 GridAvocet 收录的 173 款平台里，无代码应用构建占 38 款，客户门户占 34 款。面向外部客户或业务伙伴的应用，计费方式与内部后台明显不同，主要分为固定套餐档、按搭建席位计费和基础费加购额外席位三类。",
+        "下表汇总本文涉及的 11 款 SaaS 平台 2026 公开价目：Softr、Glide、Bubble、FlutterFlow、WeWeb、Adalo、Knack、Caspio、Noloco、Stacker 与 miniExtensions，包含计费类型与免费档情况。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "类别与计费方式",
+          "免费档",
+          "入门付费档（年付 / 月付）",
+          "更高公开档位（年付 / 月付）"
+        ],
+        "rows": [
+          [
+            "Softr",
+            "客户门户 · 固定套餐档",
+            "$0",
+            "Basic：$19/月（年付）",
+            "Pro：$99 年付（$119 月付）；Business：$329 年付"
+          ],
+          [
+            "Glide",
+            "无代码应用 · 固定套餐档",
+            "$0（2 名成员）",
+            "Basic：$25/月（月付 $25，含 100 积分）",
+            "Plus：$50/月；Pro：$125/月"
+          ],
+          [
+            "Bubble",
+            "无代码应用 · 固定套餐档",
+            "$0（Web 免费版）",
+            "Starter：$32/月（月付 $39）",
+            "Growth：$119/月年付；Team：$349/月年付"
+          ],
+          [
+            "FlutterFlow",
+            "无代码应用 · 按搭建席位",
+            "$0",
+            "Standard：$29/月（月付 $39）",
+            "Pro：$60/月（月付 $80）"
+          ],
+          [
+            "WeWeb",
+            "无代码应用 · 固定套餐档",
+            "$0",
+            "Essential：$20/月（月付 $25）",
+            "更高工作区档位请向官网确认"
+          ],
+          [
+            "Adalo",
+            "无代码应用 · 固定套餐档",
+            "$0",
+            "Starter：$52/月（年付 $624，月付 $65）",
+            "Team/Business 最高至 $200/月"
+          ],
+          [
+            "Knack",
+            "无代码应用 · 固定套餐档（纯付费）",
+            "无公开免费档",
+            "Starter：$49/月（月付 $59）",
+            "更高记录数档位：$110–$300/月"
+          ],
+          [
+            "Caspio",
+            "无代码应用 · 固定套餐档（纯付费）",
+            "无公开免费档",
+            "Explore：$270/月（月付 $300）",
+            "Build：$540/月（月付 $600）"
+          ],
+          [
+            "Noloco",
+            "无代码应用 · 基础费 + 加购席位",
+            "$0",
+            "Starter：$65/月（月付 $79）",
+            "额外席位 +$5–$6/人/月"
+          ],
+          [
+            "Stacker",
+            "无代码应用 · 固定套餐档（纯付费）",
+            "无公开免费档",
+            "Starter：$79/月（月付同为 $79）",
+            "公开固定档位：$79、$179 与 $349/月"
+          ],
+          [
+            "miniExtensions",
+            "无代码应用 · 固定套餐档",
+            "$0",
+            "Essential：$19/月（月付 $29）",
+            "Pro：$69/$89；Business：$149/$189"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "2. 客户门户对比：固定档位与额外席位加购",
+      "paragraphs": [
+        "代理商、咨询机构与运营团队搭建客户或供应商门户时，常在 Softr、Stacker、miniExtensions 和 Noloco 之间选择。前三者公布固定工作区套餐价，而 Noloco 在 Starter 基础费（年付 $65/月、月付 $79/月）之外，对额外席位另收每人每月 $5–$6。",
+        "四家平台的年付折扣差异较大：Softr 年付减免 2 个月（Pro 从月付 $119 降至 $99，省 16.8%），miniExtensions 的 Essential 档年付省 34.5%（$19 对比 $29），Noloco 的 Starter 档年付省 17.7%（$65 对比 $79）。Stacker 在本次记录中 Starter 年付与月付均为 $79/月。"
+      ],
+      "table": {
+        "headers": [
+          "门户平台",
+          "入门档（12 个月年付）",
+          "中档（年付）",
+          "最高公开档（年付）",
+          "年付相对月付节省（已核验）"
+        ],
+        "rows": [
+          [
+            "Softr",
+            "Basic $19/月（$228/年）",
+            "Pro $99/月（$1,188/年）",
+            "Business $329/月（$3,948/年）",
+            "Pro 省 $20/月（16.8%，减免 2 个月）"
+          ],
+          [
+            "Stacker",
+            "Starter $79/月（$948/年）",
+            "$179/月档（$2,148/年）",
+            "$349/月档（$4,188/年）",
+            "Starter 公开价差 $0/月（0.0%）"
+          ],
+          [
+            "miniExtensions",
+            "Essential $19/月（$228/年）",
+            "Pro $69/月（$828/年）",
+            "Business $149/月（$1,788/年）",
+            "Essential 省 34.5% · Pro 22.5% · Business 21.2%"
+          ],
+          [
+            "Noloco",
+            "Starter $65/月（$780/年）",
+            "额外席位 +$5/人/月（年付）",
+            "额外席位 +$6/人/月（月付）",
+            "Starter 省 $14/月（17.7%）"
+          ]
+        ]
+      },
+      "bullets": [
+        "关于 Noloco 内含席位：本次核验记录未列出 Starter（年付 $65/月）包含的默认席位数。与 Softr Pro（$99/月）或 Stacker（$79/月）对比前，请先确认内含人数。",
+        "Softr Basic 与 miniExtensions Essential 年付均为 $19/月，并列此组最低公开起价；其中 miniExtensions 主要面向 Airtable 扩展场景。",
+        "Softr Business（$329/月年付）与 Stacker 最高公开固定档（$349/月）每月仅相差 $20。"
+      ]
+    },
+    {
+      "heading": "3. 网页应用：一体化方案与前后端组合成本对比",
+      "paragraphs": [
+        "搭建完整网页应用时，常见两种路线：选择一体化平台（Bubble 或 Glide），或采用可视化前端（WeWeb）搭配独立 API 后端（Xano）。Bubble 提供包含托管与数据库的固定套餐（年付 Starter $32、Growth $119、Team $349，年付最高省 20%）；Glide 免费版支持 2 名成员，付费档依次为 Basic（$25/月，含 100 积分）、Plus（$50/月）与 Pro（$125/月）。",
+        "将 WeWeb（Essential 年付 $20/月，月付 $25/月）与 Xano（年付 Launch $85/月 或 Scale $224/月）搭配时会收到两份账单，但在中高档位下仍具价格优势，且后端接口可独立复用。"
+      ],
+      "table": {
+        "headers": [
+          "网页应用方案",
+          "月费（年付折算）",
+          "12 个月总费用",
+          "按月付款价格",
+          "计费要点"
+        ],
+        "rows": [
+          [
+            "Glide Basic",
+            "$25/月",
+            "$300/年",
+            "$25/月",
+            "含 100 积分；免费版限 2 名成员"
+          ],
+          [
+            "Glide Plus / Pro",
+            "$50 / $125/月",
+            "$600 / $1,500/年",
+            "请以官网月付价为准",
+            "积分与功能额度高于 Basic 档"
+          ],
+          [
+            "Bubble Starter",
+            "$32/月",
+            "$384/年",
+            "$39/月",
+            "年付每月省 $7（省 17.9%）"
+          ],
+          [
+            "Bubble Growth",
+            "$119/月",
+            "$1,428/年",
+            "年付最高省 20%",
+            "一体化中档网页应用套餐"
+          ],
+          [
+            "Bubble Team",
+            "$349/月",
+            "$4,188/年",
+            "年付最高省 20%",
+            "一体化最高公开档位"
+          ],
+          [
+            "WeWeb Essential + Xano Launch",
+            "$105/月（$20 + $85）",
+            "$1,260/年",
+            "$124/月（$25 + $99）",
+            "年付每月省 $19（省 15.3%）；分两张账单"
+          ],
+          [
+            "WeWeb Essential + Xano Scale",
+            "$244/月（$20 + $224）",
+            "$2,928/年",
+            "$274/月（$25 + $249）",
+            "年付每月省 $30（省 10.9%）；比 Bubble Team 低 $105/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. 移动端与数据库应用：按搭建席位对比固定档",
+      "paragraphs": [
+        "制作原生手机应用或重记录数数据库应用时，常见候选为 FlutterFlow、Adalo、Knack 和 Caspio。计费结构差异非常明显：FlutterFlow 按搭建席位计费（年付 Standard $29、Pro $60），而 Adalo（Starter $52，Team/Business 最高至 $200/月）、Knack（Starter $49，高记录档 $110–$300/月）及 Caspio（Explore $270，Build $540 年付）均按固定套餐收费。",
+        "FlutterFlow 是这一组中按比例年付折扣最大的工具（Standard 年付省 25.6%，Pro 年付省 25.0%），但多人协作时总席位费会迅速超过固定套餐竞品。"
+      ],
+      "table": {
+        "headers": [
+          "搭建人数",
+          "FlutterFlow Std 年付（$29/b）",
+          "FlutterFlow Std 月付（$39/b）",
+          "FlutterFlow Pro 年付（$60/b）",
+          "FlutterFlow Pro 月付（$80/b）",
+          "固定套餐参照（年付）"
+        ],
+        "rows": [
+          [
+            "1 名搭建者",
+            "$29/月（$348/年）",
+            "$39/月",
+            "$60/月（$720/年）",
+            "$80/月",
+            "Knack $49 · Adalo $52 · Caspio $270"
+          ],
+          [
+            "2 名搭建者",
+            "$58/月（$696/年）",
+            "$78/月",
+            "$120/月（$1,440/年）",
+            "$160/月",
+            "Knack $49 · Adalo $52 · Caspio $270"
+          ],
+          [
+            "3 名搭建者",
+            "$87/月（$1,044/年）",
+            "$117/月",
+            "$180/月（$2,160/年）",
+            "$240/月",
+            "Knack $110–$300 · Adalo 最高 $200"
+          ],
+          [
+            "5 名搭建者",
+            "$145/月（$1,740/年）",
+            "$195/月",
+            "$300/月（$3,600/年）",
+            "$400/月",
+            "Caspio Explore $270 · Build $540"
+          ],
+          [
+            "10 名搭建者",
+            "$290/月（$3,480/年）",
+            "$390/月",
+            "$600/月（$7,200/年）",
+            "$800/月",
+            "Caspio Explore $270 · Build $540"
+          ],
+          [
+            "20 名搭建者",
+            "$580/月（$6,960/年）",
+            "$780/月",
+            "$1,200/月（$14,400/年）",
+            "$1,600/月",
+            "Caspio Build $540（固定基础档）"
+          ]
+        ]
+      },
+      "bullets": [
+        "Knack 与 Caspio 均无公开免费档：Knack 适合预算克制的中小数据库应用（年付 $49/月起，高记录档 $110–$300/月），Caspio 位于更高预算段（年付 Explore $270/月、Build $540/月）。",
+        "Adalo Starter 年付总计 $624/年（$52/月对比月付 $65/月，省 20.0%），更高 Team/Business 档最高至 $200/月。"
+      ]
+    },
+    {
+      "heading": "5. 扩招场景测算（2b+5u 至 20b+250u）与开源替代提示",
+      "paragraphs": [
+        "为方便与内部后台工具指南横向比较，下表沿用相同的 4 个典型人员配置：2b+5u、3b+20u、10b+100u 与 20b+250u，展示 2026 已核验年付基础金额。",
+        "Noloco 特别说明：本次记录未包含 Starter（$65/月年付）内含席位数，因此该列按偏保守上限公式（$65 + $5 × 全部用户均按额外席位计算）列示。实际账单会按默认内含席位对应扣减（每个内含席位少付 $5/月）。"
+      ],
+      "table": {
+        "headers": [
+          "人员配置（b + u）",
+          "Softr Pro / Biz（基础年付）",
+          "Stacker 固定档（基础年付）",
+          "Bubble Growth / Team（年付）",
+          "FlutterFlow Std（$29/b 年付）",
+          "Noloco 上限公式（$65+$5×u）*",
+          "Caspio Explore / Build（年付）"
+        ],
+        "rows": [
+          [
+            "2b + 5u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$58/月",
+            "$90/月（若 5 人均需加购）",
+            "$270 / $540"
+          ],
+          [
+            "3b + 20u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$87/月",
+            "$165/月（若 20 人均需加购）",
+            "$270 / $540"
+          ],
+          [
+            "10b + 100u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$290/月",
+            "$565/月（若 100 人均需加购）",
+            "$270 / $540"
+          ],
+          [
+            "20b + 250u",
+            "$99 / $329",
+            "$79 / $179 / $349",
+            "$119 / $349",
+            "$580/月",
+            "$1,315/月（若 250 人均需加购）",
+            "$270 / $540"
+          ]
+        ]
+      },
+      "bullets": [
+        "*Softr、Stacker、Bubble 与 Caspio 列示的是公开基础档价格；服务 100–250 名以上活跃用户时，请务必确认外部用户上限、记录配额与访问额度。",
+        "开源参考（来自 GridAvocet 19 个明确 SPDX 许可核查）：Saltcorn（MIT，2,104 星标，2026-12-16 更新）与 Lowdefy（Apache-2.0，3,032 星标，2026-12-23 更新）均保持活跃。PocketBase（MIT，61,603 星标，2026-10-26 最后更新）在记录中标注为已归档，新项目选型前须留意后续维护风险。",
+        "NOASSERTION 排除提示：directus/directus（39,449 星标，2026-12-22 更新）在自动许可检查中返回 NOASSERTION，未计入 19 个明确 SPDX 清单，法务人员须直接查阅仓库许可文本。"
+      ]
+    },
+    {
+      "heading": "6. 选型与年付采购核查清单",
+      "paragraphs": [
+        "无代码应用和客户门户的超支，多半来自年付中途撞上积分、记录数或外部登录人数上限。提交采购审批前，建议按以下五点逐一核对。"
+      ],
+      "bullets": [
+        "按用户类型选计费模式：外部客户远多于内部搭建者时，优先考察固定档门户（Softr、Stacker、miniExtensions）；选择 Noloco 前务必问清默认内含席位。",
+        "前后端组合要合并记账：WeWeb Essential（$20/月）单看起价很低，比较时应使用 WeWeb + Xano 组合总价（Launch $105/月 或 Scale $244/月年付）对照 Bubble Growth（$119/月）与 Team（$349/月）。",
+        "签约年付前测算真实用量：核对 Glide Basic 的 100 积分上限以及 Knack 的高记录档区间（$110–$300/月）是否够用。",
+        "规模稳定后再享受年付折扣：FlutterFlow Standard（省 25.6%）、miniExtensions Essential（省 34.5%）、Adalo Starter（省 20.0%）、WeWeb Essential（省 20.0%）、Noloco Starter（省 17.7%）、Knack Starter（省 16.9%）、Softr Pro（省 16.8%）与 Caspio Explore/Build（省 10.0%）。",
+        "单独核验安全与合规承诺：GridAvocet 仅汇总公开价格信息，不构成安全认证或工程审查结论。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Softr、Stacker、miniExtensions 与 Noloco 中哪款客户门户更容易做年度预算？",
+      "a": "Softr（年付 Basic $19、Pro $99、Business $329）、Stacker（固定档 $79、$179、$349）与 miniExtensions（年付 Essential $19、Pro $69、Business $149）均采用固定工作区套餐价，基础支出更好预测。Noloco 为 Starter $65/月年付（月付 $79）外加额外席位 $5–$6/人，面向大量外部用户前应确认内含席位与预计登录人数。"
+    },
+    {
+      "q": "Bubble 和 WeWeb + Xano 组合比起来哪个更便宜？",
+      "a": "入门阶段 Bubble Starter（年付 $32/月，$384/年）远低于 WeWeb Essential + Xano Launch（年付 $105/月，$1,260/年）。中档阶段 WeWeb + Xano Launch（$105/月）比 Bubble Growth（$119/月）每月低 $14（年省 $168）。较高公开档位下，WeWeb + Xano Scale（$244/月）比 Bubble Team（$349/月）每月低 $105（年省 $1,260），但需分别管理两家供应商账单。"
+    },
+    {
+      "q": "FlutterFlow 与 Adalo 相比，小团队和大团队怎么选预算？",
+      "a": "1 名搭建者时，FlutterFlow Standard（年付 $29/月，$348/年）比 Adalo Starter（年付 $52/月，$624/年）每月少 $23（年省 $276）。到了 2 名搭建者，FlutterFlow Standard（$58/月）超过 Adalo Starter（$52/月）。到了 5 名搭建者，FlutterFlow Pro（年付 $300/月）已高于 Adalo 公开的 Team/Business 上限（最高 $200/月）。"
+    },
+    {
+      "q": "什么情况会考虑 Knack 或 Caspio，PocketBase 还能直接用吗？",
+      "a": "Knack 与 Caspio 均无公开免费档：Knack（年付 $49/月起，高记录档 $110–$300/月）适合中小企业数据库应用，Caspio（年付 Explore $270/月、Build $540/月）面向更高预算场景。若关注开源项目 PocketBase（MIT，61,603 星标），需注意本次快照显示其已于 2026-10-26 归档；新建自建应用可同步评估仍在活跃维护的 Saltcorn（MIT）或 Lowdefy（Apache-2.0）。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Softr 官方定价页",
+      "url": "https://www.softr.io/pricing"
+    },
+    {
+      "label": "Glide 官方定价页",
+      "url": "https://www.glideapps.com/pricing"
+    },
+    {
+      "label": "Bubble 官方定价页",
+      "url": "https://bubble.io/pricing"
+    },
+    {
+      "label": "FlutterFlow 官方定价页",
+      "url": "https://www.flutterflow.io/pricing"
+    },
+    {
+      "label": "WeWeb 官方定价页",
+      "url": "https://www.weweb.io/pricing"
+    },
+    {
+      "label": "Xano 官方定价页",
+      "url": "https://www.xano.com/pricing/"
+    },
+    {
+      "label": "Adalo 官方定价页",
+      "url": "https://www.adalo.com/pricing"
+    },
+    {
+      "label": "Knack 官方定价页",
+      "url": "https://www.knack.com/pricing"
+    },
+    {
+      "label": "Caspio 官方定价页",
+      "url": "https://www.caspio.com/pricing/"
+    },
+    {
+      "label": "Noloco 官方定价页",
+      "url": "https://noloco.io/pricing"
+    },
+    {
+      "label": "Stacker 官方定价页",
+      "url": "https://www.stackerhq.com/pricing"
+    },
+    {
+      "label": "miniExtensions 官方定价页",
+      "url": "https://miniextensions.com/pricing/"
+    }
+  ]
+}

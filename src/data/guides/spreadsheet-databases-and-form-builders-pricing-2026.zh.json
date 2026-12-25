@@ -1,0 +1,404 @@
+{
+  "slug": "spreadsheet-databases-and-form-builders-pricing-2026",
+  "title": "2026 表格数据库与在线表单定价指南",
+  "subtitle": "对比 Airtable、SmartSuite、Baserow、NocoDB、Rows 的按席位费用，以及接口工具、托管表单与 WordPress 年授权方案。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为公开软件定价与 SPDX 开源许可信息参考，不构成信息安全认证、数据合规建议、法律意见或工程验收结论。文中美元价格均来自 2026-12-25 核验的各厂商官方定价页。",
+  "sections": [
+    {
+      "heading": "目录范围与两类收费方式",
+      "paragraphs": [
+        "截至 2026-12-25，GridAvocet 共收录 173 款平台，其中表格数据库（spreadsheet-databases）32 款（7 款公开定价 SaaS、2 款明确 SPDX 开源项目、23 款仅限询价），在线表单工具（form-builders）35 款（12 款公开定价 SaaS、6 款明确 SPDX 开源项目、17 款仅限询价）。",
+        "这两类产品的计费单位差异明显。协作型表格数据库主要按使用席位收费，而表格接口工具、托管表单和 WordPress 插件多按固定档位或网站年授权收费。"
+      ],
+      "bullets": [
+        "按席位计费的表格数据库（5 款公开定价）：Airtable、SmartSuite、NocoDB、Baserow、Rows，月费随团队人数线性增长。",
+        "按档位计费的表格 REST 接口工具（2 款公开定价）：Sheety、SheetDB，不按成员人数加价，适合作为轻型网站或应用的数据读取层。",
+        "按档位计费的托管表单工具（10 款公开定价）：Formspree、Fillout、Wufoo、Paperform、Youform、Formsite、Tally、Cognito Forms、Typeform、Jotform，主要按提交量、表单数量或功能等级区分价格。",
+        "WordPress 年授权表单插件（2 款已核验价格 + 1 款未定价参考）：Gravity Forms 与 WPForms 按年收授权费；Fluent Forms 在本次 2026-12-25 核验批次中暂无美元定价记录，下文如实标注而不编造数值。"
+      ]
+    },
+    {
+      "heading": "按席位表格数据库：2026 官方美元定价对比",
+      "paragraphs": [
+        "5 款公开定价的协作型表格数据库均按用户或席位计价。Airtable、SmartSuite、Baserow 和 Rows 选择年付通常比月付便宜约 17% 至 25%，NocoDB 的 Plus 档在本批次官方页记录中均为 $12/席位/月。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "收费模式",
+          "入门付费档",
+          "年付折合月费",
+          "月付单价",
+          "免费版",
+          "更高公开档位"
+        ],
+        "rows": [
+          [
+            "Rows",
+            "免费增值（按人）",
+            "Plus",
+            "$6/人/月",
+            "$8/人/月",
+            "有（$0）",
+            "Pro 年付 $59/月（月付 $79/月）"
+          ],
+          [
+            "Baserow",
+            "免费增值（按人）",
+            "Premium",
+            "$10/人/月",
+            "$12/人/月",
+            "有（$0）",
+            "Advanced 年付 $18/人/月（月付 $22/人/月）"
+          ],
+          [
+            "NocoDB",
+            "免费增值（按席位）",
+            "Plus",
+            "$12/席位/月",
+            "$12/席位/月",
+            "有（$0）",
+            "Business $24/席位/月；Enterprise $45/席位/月"
+          ],
+          [
+            "SmartSuite",
+            "纯商业收费（按席位）",
+            "Team",
+            "$15/席位/月",
+            "$20/席位/月",
+            "无",
+            "Pro $32/$36/席位/月；Enterprise $54/席位/月"
+          ],
+          [
+            "Airtable",
+            "免费增值（按席位）",
+            "Team",
+            "$20/席位/月",
+            "$24/席位/月",
+            "有（$0）",
+            "Business 年付 $45/席位/月；Enterprise Scale 定制"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "团队人数放大后的费用：5、10、25 席位年付测算",
+      "paragraphs": [
+        "团队一旦超过 10 人，按席位单价的差距会迅速拉开全年总支出。下表仅按官方年付折合月费乘以付费席位数计算，未包含税费、超额存储或额外增购项。"
+      ],
+      "table": {
+        "headers": [
+          "方案（年付）",
+          "每席位月费",
+          "5 席位（月/年）",
+          "10 席位（月/年）",
+          "25 席位（月/年）"
+        ],
+        "rows": [
+          [
+            "Rows Plus",
+            "$6/月",
+            "$30/月（$360/年）",
+            "$60/月（$720/年）",
+            "$150/月（$1,800/年）"
+          ],
+          [
+            "Baserow Premium",
+            "$10/月",
+            "$50/月（$600/年）",
+            "$100/月（$1,200/年）",
+            "$250/月（$3,000/年）"
+          ],
+          [
+            "NocoDB Plus",
+            "$12/月",
+            "$60/月（$720/年）",
+            "$120/月（$1,440/年）",
+            "$300/月（$3,600/年）"
+          ],
+          [
+            "SmartSuite Team",
+            "$15/月",
+            "$75/月（$900/年）",
+            "$150/月（$1,800/年）",
+            "$375/月（$4,500/年）"
+          ],
+          [
+            "Airtable Team",
+            "$20/月",
+            "$100/月（$1,200/年）",
+            "$200/月（$2,400/年）",
+            "$500/月（$6,000/年）"
+          ],
+          [
+            "Airtable Business",
+            "$45/月",
+            "$225/月（$2,700/年）",
+            "$450/月（$5,400/年）",
+            "$1,125/月（$13,500/年）"
+          ]
+        ]
+      },
+      "bullets": [
+        "官方示例参考：NocoDB 定价页直接给出了 9 席位 Plus 示例，月费为 $108/月（$1,296/年），与 $12 乘以 9 一致。",
+        "Airtable 升档差价：25 人从 Team（$500/月）升至 Business（$1,125/月），年付每月多出 $625（全年多出 $7,500）。",
+        "SmartSuite 对比 Airtable：同样 25 席位，SmartSuite Team（$375/月）比 Airtable Team（$500/月）每年省 $1,500，但本批次官方页未列出免费档。",
+        "Baserow 对比 Airtable：同为 25 席位时，Baserow Premium（$250/月）正好是 Airtable Team（$500/月）官方挂牌价的一半。"
+      ]
+    },
+    {
+      "heading": "固定档位表格接口工具：Sheety 与 SheetDB",
+      "paragraphs": [
+        "如果业务只需要通过接口读写现有电子表格，而不需要给每位同事分配协作后台席位，Sheety 和 SheetDB 这类固定档位工具在团队扩编时价格保持稳定，仅受各档位调用限额约束。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "免费版",
+          "入门付费档",
+          "年付折合月费",
+          "月付价格",
+          "更高公开档位"
+        ],
+        "rows": [
+          [
+            "Sheety",
+            "有（$0）",
+            "Basic",
+            "$9.99/月",
+            "$9.99/月",
+            "Pro $29.99/月；Business $49/月；Enterprise $79.99/月"
+          ],
+          [
+            "SheetDB",
+            "有（$0）",
+            "Pro",
+            "$25.49/月",
+            "$29.99/月",
+            "Business $42.49/$49.99/月；Scale $110.49/$129.99/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "固定月费托管表单工具：2026 已核验报价总表",
+      "paragraphs": [
+        "托管表单工具普遍不按查看席位收费，而是按月度提交量、活跃表单数或功能级别收固定月费。下表按年付入门价从低到高列出全部 10 款已核验工具。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "模式",
+          "入门付费档",
+          "年付折合月费",
+          "月付单价",
+          "免费版",
+          "已核验说明与更高档位"
+        ],
+        "rows": [
+          [
+            "Formspree",
+            "免费增值",
+            "Personal",
+            "$10/月（$120/年）",
+            "$15/月",
+            "有（$0）",
+            "Professional $20/$30/月；Business $60/$90/月"
+          ],
+          [
+            "Fillout",
+            "免费增值",
+            "Starter",
+            "$15/月（$180/年）",
+            "$19/月",
+            "有（$0，不限席位、1,000 份回收/月）",
+            "Pro $40/月（$480/年）；Business $75/月（$900/年）"
+          ],
+          [
+            "Wufoo",
+            "免费增值",
+            "Starter",
+            "$16.25/月（约 $195/年）",
+            "$16.25/月",
+            "有（$0）",
+            "Professional $399/年（约 $33.25/月）；Advanced $999/年"
+          ],
+          [
+            "Paperform",
+            "免费增值",
+            "Essentials",
+            "$20/月",
+            "$25/月",
+            "有（$0）",
+            "付费档从年付 $20/月（月付 $25）起，另有 $49/月档"
+          ],
+          [
+            "Youform",
+            "免费增值",
+            "Pro",
+            "$20/月（$240/年）",
+            "$29/月",
+            "有（$0）",
+            "Agency 年付 $60/月（月付 $89/月）"
+          ],
+          [
+            "Formsite",
+            "纯商业收费",
+            "Deluxe",
+            "$21/月（$249.95/年）",
+            "$21/月",
+            "无",
+            "Pro 1 $34/月（$399.95/年）；Pro 2 $59/月（$699.95/年）"
+          ],
+          [
+            "Tally",
+            "免费增值",
+            "Pro",
+            "$24/月",
+            "$29/月",
+            "有（$0，不限表单数）",
+            "Business 年付 $74/月"
+          ],
+          [
+            "Cognito Forms",
+            "纯商业收费",
+            "Pro",
+            "$24/月",
+            "$25/月",
+            "无",
+            "Team $50-$62/月；Enterprise $100-$199/月"
+          ],
+          [
+            "Typeform",
+            "纯商业收费",
+            "Basic",
+            "$28/月",
+            "$39/月",
+            "无",
+            "Basic 含 100 份回收/月（年付省 30%）；Plus 年付 $56/月"
+          ],
+          [
+            "Jotform",
+            "免费增值",
+            "Bronze",
+            "$34/月",
+            "$39/月",
+            "有（$0，5 张表单、100 次提交/月）",
+            "Silver $49/月；Gold $99-$129/月"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Typeform、Fillout、Tally、Jotform 与平价替代方案细看",
+      "paragraphs": [
+        "只看入门月费容易忽略回收量上限。Typeform Basic 年付 $28/月（$336/年）仅包含每月 100 份回收；相比之下，Fillout 的免费版就提供不限席位与每月 1,000 份回收，付费档从年付 $15/月起。"
+      ],
+      "bullets": [
+        "Typeform（Basic 年付 $28 / Plus 年付 $56）：纯商业定价，本批次无免费版记录；月付 Basic 为 $39/月，年付标注节省 30%。",
+        "Fillout（免费 1,000 份 / Starter $15 / Pro $40 / Business $75）：年付对应全年 $180、$480 与 $900，适合提交量超过 100 份/月的团队。",
+        "Tally（免费不限表单 / Pro 年付 $24 / Business 年付 $74）：适合需要同时发布大量表单的场景，Pro 月付为 $29/月。",
+        "Jotform（Starter $0 / Bronze 年付 $34 / Silver $49 / Gold $99-$129）：免费档限制 5 张表单与每月 100 次提交，Bronze 年付为 $408/年，比 Typeform Basic 年付每月高 $6。",
+        "更低价的固定档位选项：Youform Pro（年付 $20/月、$240/年）、Paperform Essentials（年付 $20/月、月付 $25）以及面向前端表单提交接口的 Formspree Personal（年付 $10/月、$120/年），每月均比 Typeform Basic 低 $8 至 $18。"
+      ]
+    },
+    {
+      "heading": "WordPress 表单年授权：Gravity Forms、WPForms 与 Fluent Forms",
+      "paragraphs": [
+        "已经自建 WordPress 站点的团队采用年授权插件，可以避开 SaaS 平台按提交量计费的限制。不过下单前需要区分首年优惠价与次年续费价，并自行承担服务器、备份与插件维护成本。"
+      ],
+      "table": {
+        "headers": [
+          "插件",
+          "授权类型",
+          "首年入门价",
+          "折合月费",
+          "续费价与更高档位"
+        ],
+        "rows": [
+          [
+            "Gravity Forms",
+            "WordPress 年授权",
+            "Basic $59/年",
+            "约 $4.92/月",
+            "Pro $159/年；Elite $259/年（未另列优惠差价）"
+          ],
+          [
+            "WPForms",
+            "WordPress 年授权（首年促销）",
+            "Basic 首年 $49.50/年",
+            "首年约 $4.13/月（续费约 $8.29/月）",
+            "Basic 续费 $99.50/年；Plus $99.50/年；Pro $199.50/年"
+          ],
+          [
+            "Fluent Forms",
+            "WordPress 插件（未核验报价）",
+            "不在本次 35 款核验表内",
+            "暂无",
+            "请直接查阅 https://fluentforms.com 最新年授权价格"
+          ]
+        ]
+      },
+      "bullets": [
+        "首年与次年差价：WPForms Basic 首年促销价（$49.50/年）比 Gravity Forms Basic（$59/年）便宜 $9.50，但续费恢复至 $99.50/年后，每年反而高出 $40.50。",
+        "Fluent Forms 缺价说明：Fluent Forms 位于候选名单与 WordPress 选型场景中，但本次 2026-12-25 的 35 款官方定价核验批次未收录其实时美元价，本文不作估算。",
+        "年授权与托管 SaaS 比较：即便是 Gravity Forms Elite（$259/年），单论软件授权费也低于 Typeform Basic 年付（$336/年）与 Jotform Bronze 年付（$408/年），但需另算主机与运维投入。"
+      ]
+    },
+    {
+      "heading": "年付下单前核对清单",
+      "bullets": [
+        "先区分编辑席位与只读人数：使用 Airtable、SmartSuite、Baserow、NocoDB、Rows 时，先确认哪些成员必须购买付费席位。",
+        "按峰值月份核对回收上限：对比活动高峰期提交量与 Typeform Basic（100 份/月）或 Jotform Starter（100 次/月）等上限，避免中途停用。",
+        "按次年续费价做长期预算：留意 WPForms Basic 首年 $49.50、续费 $99.50 这类促销结构，不要只按首年报价核算多年总费用。",
+        "按开源许可核验结果考虑自建：GridAvocet 另行发布的 2026 开源无代码与表单 SPDX 许可核验报告，收录了 Grist（Apache-2.0）、Mathesar（GPL-3.0）以及表单工具 react-jsonschema-form（Apache-2.0）、HeyForm（AGPL-3.0）、SurveyJS（MIT）、FormKit（MIT）、Form.io（OSL-3.0）等 19 个明确 SPDX 项目。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026 年 10 席位年付时，Airtable Team 相比 SmartSuite、NocoDB、Baserow 和 Rows 贵多少？",
+      "a": "按年付折合月费乘以 10 席位计算：Airtable Team 为 $200/月（$2,400/年），SmartSuite Team 为 $150/月（$1,800/年），NocoDB Plus 为 $120/月（$1,440/年），Baserow Premium 为 $100/月（$1,200/年），Rows Plus 为 $60/月（$720/年）。"
+    },
+    {
+      "q": "Fillout 和 Tally 相比 Typeform 的入门价格与额度差在哪里？",
+      "a": "Typeform Basic 年付 $28/月（月付 $39/月），含每月 100 份回收且无免费版。Fillout 免费版支持不限席位与每月 1,000 份回收，Starter 年付 $15/月（$180/年），Pro $40/月，Business $75/月。Tally 免费版不限表单数，Pro 年付 $24/月（月付 $29/月），Business 年付 $74/月。"
+    },
+    {
+      "q": "为什么本文没有列出 Fluent Forms 的美元价格？",
+      "a": "GridAvocet 仅展示 2026-12-25 核验的 35 款官方美元报价表内的数据。Fluent Forms 虽在 WordPress 表单插件候选名单内（https://fluentforms.com），但不在本次核验表中，因此不填写未经核验的估算金额。"
+    },
+    {
+      "q": "Gravity Forms 和 WPForms 到了第二年谁更省钱？",
+      "a": "按本次核验价格，WPForms Basic 首年促销价为 $49.50/年，次年续费为 $99.50/年；Gravity Forms Basic 为 $59/年，未另列首年与续费差价。下单前请以结算页最新续费条款为准。"
+    },
+    {
+      "q": "什么时候选 Sheety 或 SheetDB 比选 Airtable 或 NocoDB 更划算？",
+      "a": "当数据本来就保存在电子表格里、且团队只需要稳定的 HTTP 读取与写入接口时，Sheety（Basic 固定 $9.99/月）或 SheetDB（Pro 年付固定 $25.49/月）无需按团队人数叠加席位费。"
+    }
+  ],
+  "sources": [
+    { "label": "GridAvocet 目录", "url": "https://gridavocet.windseed.app" },
+    { "label": "Airtable 官方定价", "url": "https://airtable.com/pricing" },
+    { "label": "SmartSuite 官方定价", "url": "https://www.smartsuite.com/pricing" },
+    { "label": "Baserow 官方定价", "url": "https://baserow.io/pricing" },
+    { "label": "NocoDB 官方定价", "url": "https://nocodb.com/pricing" },
+    { "label": "Rows 官方定价", "url": "https://rows.com/pricing" },
+    { "label": "Sheety 官方定价", "url": "https://sheety.co/pricing" },
+    { "label": "SheetDB 官方定价", "url": "https://sheetdb.io/pricing" },
+    { "label": "Typeform 官方定价", "url": "https://www.typeform.com/pricing/" },
+    { "label": "Fillout 官方定价", "url": "https://www.fillout.com/pricing" },
+    { "label": "Tally 官方定价", "url": "https://tally.so/pricing" },
+    { "label": "Jotform 官方定价", "url": "https://www.jotform.com/pricing/" },
+    { "label": "Paperform 官方定价", "url": "https://paperform.co/pricing/" },
+    { "label": "Cognito Forms 官方定价", "url": "https://www.cognitoforms.com/pricing" },
+    { "label": "Formsite 官方定价", "url": "https://www.formsite.com/pricing.html" },
+    { "label": "Wufoo 官方定价", "url": "https://www.wufoo.com/pricing/" },
+    { "label": "Youform 官方定价", "url": "https://youform.com/pricing" },
+    { "label": "Formspree 官方定价", "url": "https://formspree.io/plans" },
+    { "label": "Gravity Forms 官方定价", "url": "https://www.gravityforms.com/pricing/" },
+    { "label": "WPForms 官方定价", "url": "https://wpforms.com/pricing/" },
+    { "label": "Fluent Forms（官网，不在本批次核验表内）", "url": "https://fluentforms.com" }
+  ]
+}

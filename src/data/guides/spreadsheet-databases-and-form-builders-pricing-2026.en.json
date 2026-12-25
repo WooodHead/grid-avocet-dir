@@ -1,0 +1,404 @@
+{
+  "slug": "spreadsheet-databases-and-form-builders-pricing-2026",
+  "title": "2026 Spreadsheet Databases & Form Builders Pricing Guide",
+  "subtitle": "Per-seat Airtable, SmartSuite, Baserow, NocoDB, and Rows cost math versus flat-tier REST API bridges, hosted form builders, and WordPress annual licenses.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing and SPDX license reference only; NOT information-security certification, data-compliance advice, or engineering sign-off. All USD rates reflect publicly published vendor rate cards verified on 2026-12-25.",
+  "sections": [
+    {
+      "heading": "Catalog Scope & Two Distinct Pricing Models",
+      "paragraphs": [
+        "GridAvocet tracks 173 platforms as of 2026-12-25, including 32 spreadsheet-databases (7 priced SaaS tools, 2 clean-SPDX open-source projects, and 23 quote-only listings) and 35 form-builders (12 priced SaaS tools, 6 clean-SPDX open-source projects, and 17 quote-only listings).",
+        "Across these two categories, buyer budgets diverge sharply depending on the billing unit. Collaborative spreadsheet databases charge per user seat, while spreadsheet API bridges, hosted form builders, and WordPress form plugins charge flat workspace tiers or annual site licenses."
+      ],
+      "bullets": [
+        "Per-seat spreadsheet databases (5 priced tools): Airtable, SmartSuite, NocoDB, Baserow, and Rows scale monthly cost directly with editor or member headcount.",
+        "Flat-tier spreadsheet API bridges (2 priced tools): Sheety and SheetDB price by plan tier rather than headcount, making them predictable backends for lightweight sites and apps.",
+        "Flat-fee hosted form builders (10 priced tools): Formspree, Fillout, Wufoo, Paperform, Youform, Formsite, Tally, Cognito Forms, Typeform, and Jotform meter primarily on submission volume, form limits, or feature tier.",
+        "WordPress annual form licenses (2 priced + 1 unpriced reference): Gravity Forms and WPForms bill once per year per license tier. Fluent Forms is noted below without a dollar figure because it has no verified live USD rate card in this 2026-12-25 snapshot."
+      ]
+    },
+    {
+      "heading": "Per-Seat Spreadsheet Databases: 2026 Live USD Rates",
+      "paragraphs": [
+        "All five collaborative spreadsheet database SaaS tools with live published pricing charge per user or per seat. Annual billing typically trims 17% to 25% off the monthly rate on Airtable, SmartSuite, Baserow, and Rows, while NocoDB publishes flat $12/seat/mo Plus pricing on both annual and monthly columns in this snapshot."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Entry Paid Plan",
+          "Annual / mo",
+          "Monthly Rate",
+          "Free Tier",
+          "Higher Published Tiers"
+        ],
+        "rows": [
+          [
+            "Rows",
+            "Freemium (per_user)",
+            "Plus",
+            "$6/user/mo",
+            "$8/user/mo",
+            "Yes ($0)",
+            "Pro $59/mo annual ($79 monthly)"
+          ],
+          [
+            "Baserow",
+            "Freemium (per_user)",
+            "Premium",
+            "$10/user/mo",
+            "$12/user/mo",
+            "Yes ($0)",
+            "Advanced $18/user/mo annual ($22 monthly)"
+          ],
+          [
+            "NocoDB",
+            "Freemium (per_user)",
+            "Plus",
+            "$12/seat/mo",
+            "$12/seat/mo",
+            "Yes ($0)",
+            "Business $24/seat/mo; Enterprise $45/seat/mo"
+          ],
+          [
+            "SmartSuite",
+            "Commercial (per_user)",
+            "Team",
+            "$15/seat/mo",
+            "$20/seat/mo",
+            "No",
+            "Pro $32/$36 per seat/mo; Enterprise $54/seat/mo"
+          ],
+          [
+            "Airtable",
+            "Freemium (per_user)",
+            "Team",
+            "$20/seat/mo",
+            "$24/seat/mo",
+            "Yes ($0)",
+            "Business $45/seat/mo annual; Enterprise Scale custom"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Headcount Math: 5, 10, and 25 Seats on Annual Billing",
+      "paragraphs": [
+        "Multiplying entry-tier per-seat prices across typical operations team sizes shows how quickly seat creep separates Airtable from lower-priced alternatives. Figures below use published annual-billing monthly equivalents multiplied strictly by paid seat count; taxes, add-ons, and overage packs are excluded."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Annual Billing)",
+          "Rate / Seat",
+          "5 Seats (mo / yr)",
+          "10 Seats (mo / yr)",
+          "25 Seats (mo / yr)"
+        ],
+        "rows": [
+          [
+            "Rows Plus",
+            "$6/mo",
+            "$30/mo ($360/yr)",
+            "$60/mo ($720/yr)",
+            "$150/mo ($1,800/yr)"
+          ],
+          [
+            "Baserow Premium",
+            "$10/mo",
+            "$50/mo ($600/yr)",
+            "$100/mo ($1,200/yr)",
+            "$250/mo ($3,000/yr)"
+          ],
+          [
+            "NocoDB Plus",
+            "$12/mo",
+            "$60/mo ($720/yr)",
+            "$120/mo ($1,440/yr)",
+            "$300/mo ($3,600/yr)"
+          ],
+          [
+            "SmartSuite Team",
+            "$15/mo",
+            "$75/mo ($900/yr)",
+            "$150/mo ($1,800/yr)",
+            "$375/mo ($4,500/yr)"
+          ],
+          [
+            "Airtable Team",
+            "$20/mo",
+            "$100/mo ($1,200/yr)",
+            "$200/mo ($2,400/yr)",
+            "$500/mo ($6,000/yr)"
+          ],
+          [
+            "Airtable Business",
+            "$45/mo",
+            "$225/mo ($2,700/yr)",
+            "$450/mo ($5,400/yr)",
+            "$1,125/mo ($13,500/yr)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Vendor example note: NocoDB explicitly publishes a 9-seat Plus example at $108/mo ($1,296/yr), matching $12/seat/mo times 9.",
+        "Team-to-Business jump: Upgrading 25 seats from Airtable Team ($500/mo) to Airtable Business ($1,125/mo) adds $625/mo ($7,500/yr) on annual billing.",
+        "SmartSuite vs Airtable at 25 seats: SmartSuite Team ($375/mo) saves $125/mo ($1,500/yr) versus Airtable Team ($500/mo), though SmartSuite does not list a permanent $0 free tier in this snapshot.",
+        "Baserow vs Airtable at 25 seats: Baserow Premium ($250/mo) runs exactly half the list price of Airtable Team ($500/mo) at the same paid seat count."
+      ]
+    },
+    {
+      "heading": "Flat-Tier Spreadsheet REST API Bridges: Sheety & SheetDB",
+      "paragraphs": [
+        "Teams that only want to read and write spreadsheet rows through HTTP APIs do not need collaborative workspace seats for every viewer. Sheety and SheetDB publish flat tier pricing that stays fixed as your team grows, subject to each vendor's published tier quotas."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Free Tier",
+          "Entry Paid Plan",
+          "Annual / mo",
+          "Monthly Rate",
+          "Higher Published Tiers"
+        ],
+        "rows": [
+          [
+            "Sheety",
+            "Yes ($0)",
+            "Basic",
+            "$9.99/mo",
+            "$9.99/mo",
+            "Pro $29.99/mo; Business $49/mo; Enterprise $79.99/mo"
+          ],
+          [
+            "SheetDB",
+            "Yes ($0)",
+            "Pro",
+            "$25.49/mo",
+            "$29.99/mo",
+            "Business $42.49/$49.99/mo; Scale $110.49/$129.99/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Flat-Fee Hosted Form Builders: 2026 Verified Rate Cards",
+      "paragraphs": [
+        "Hosted form builders generally avoid per-viewer seat pricing and instead charge a flat workspace rate tied to monthly response caps, active form counts, or workflow features. The table below lists all 10 verified flat-fee hosted form SaaS tools ordered from lowest annual entry rate to highest."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Entry Paid Plan",
+          "Annual / mo",
+          "Monthly Rate",
+          "Free Tier",
+          "Verified Notes & Higher Tiers"
+        ],
+        "rows": [
+          [
+            "Formspree",
+            "Freemium",
+            "Personal",
+            "$10/mo ($120/yr)",
+            "$15/mo",
+            "Yes ($0)",
+            "Professional $20/$30/mo; Business $60/$90/mo"
+          ],
+          [
+            "Fillout",
+            "Freemium",
+            "Starter",
+            "$15/mo ($180/yr)",
+            "$19/mo",
+            "Yes ($0; unlimited seats, 1,000 resp/mo)",
+            "Pro $40/mo ($480/yr); Business $75/mo ($900/yr)"
+          ],
+          [
+            "Wufoo",
+            "Freemium",
+            "Starter",
+            "$16.25/mo (~$195/yr)",
+            "$16.25/mo",
+            "Yes ($0)",
+            "Professional $399/yr (~$33.25/mo); Advanced $999/yr"
+          ],
+          [
+            "Paperform",
+            "Freemium",
+            "Essentials",
+            "$20/mo",
+            "$25/mo",
+            "Yes ($0)",
+            "Paid plans from $20/mo annual ($25 monthly) and $49/mo"
+          ],
+          [
+            "Youform",
+            "Freemium",
+            "Pro",
+            "$20/mo ($240/yr)",
+            "$29/mo",
+            "Yes ($0)",
+            "Agency $60/mo annual ($89 monthly)"
+          ],
+          [
+            "Formsite",
+            "Commercial",
+            "Deluxe",
+            "$21/mo ($249.95/yr)",
+            "$21/mo",
+            "No",
+            "Pro 1 $34/mo ($399.95/yr); Pro 2 $59/mo ($699.95/yr)"
+          ],
+          [
+            "Tally",
+            "Freemium",
+            "Pro",
+            "$24/mo",
+            "$29/mo",
+            "Yes ($0; unlimited forms)",
+            "Business $74/mo annual"
+          ],
+          [
+            "Cognito Forms",
+            "Commercial",
+            "Pro",
+            "$24/mo",
+            "$25/mo",
+            "No",
+            "Team $50-$62/mo; Enterprise $100-$199/mo"
+          ],
+          [
+            "Typeform",
+            "Commercial",
+            "Basic",
+            "$28/mo",
+            "$39/mo",
+            "No",
+            "100 responses/mo on Basic (save 30% yearly); Plus $56/mo annual"
+          ],
+          [
+            "Jotform",
+            "Freemium",
+            "Bronze",
+            "$34/mo",
+            "$39/mo",
+            "Yes ($0; 5 forms, 100 sub/mo)",
+            "Silver $49/mo; Gold $99-$129/mo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Comparing Typeform, Fillout, Tally, Jotform & Emerging Flat Plans",
+      "paragraphs": [
+        "Headline entry rates can mislead buyers if response caps differ by 10x. Typeform Basic costs $28/mo annually ($336/yr) for 100 responses per month, whereas Fillout gives unlimited seats and 1,000 responses per month on its $0 free tier before paid plans begin at $15/mo annual."
+      ],
+      "bullets": [
+        "Typeform ($28 Basic / $56 Plus annual): Commercial-only rate card with no free tier in this snapshot; annual billing reflects a stated 30% discount off monthly ($39/mo Basic).",
+        "Fillout (Free 1,000 / Starter $15 / Pro $40 / Business $75): Published annual rates correspond to $180/yr, $480/yr, and $900/yr, offering one of the clearest step-ups for teams collecting more than 100 responses per month.",
+        "Tally (Free unlimited forms / Pro $24 / Business $74 annual): Ideal starting point when teams need many live forms without counting form slots, stepping up to $24/mo annual ($29 monthly) for Pro.",
+        "Jotform (Starter $0 / Bronze $34 / Silver $49 / Gold $99-$129): Free Starter allows 5 forms and 100 submissions/mo; Bronze annual is $34/mo ($408/yr), or $6/mo above Typeform Basic annual.",
+        "Lower-cost flat alternatives: Youform Pro ($20/mo annual, $240/yr), Paperform Essentials ($20/mo annual, $25 monthly), and Formspree Personal ($10/mo annual, $120/yr for headless form endpoints) all undercut Typeform Basic by $8 to $18 per month."
+      ]
+    },
+    {
+      "heading": "WordPress Annual Form Licenses: Gravity Forms, WPForms & Fluent Forms",
+      "paragraphs": [
+        "For organizations already running self-managed WordPress sites, annual plugin licenses eliminate per-response SaaS metering. However, published intro discounts can hide a steep Year 2 renewal jump, and buyers still pay for WordPress hosting, backups, and plugin maintenance."
+      ],
+      "table": {
+        "headers": [
+          "Plugin",
+          "License Structure",
+          "Entry Year 1 Price",
+          "Monthly Eq.",
+          "Renewal / Higher Tiers"
+        ],
+        "rows": [
+          [
+            "Gravity Forms",
+            "WordPress annual license",
+            "Basic $59/yr",
+            "$4.92/mo eq.",
+            "Pro $159/yr; Elite $259/yr (no promo discount split listed)"
+          ],
+          [
+            "WPForms",
+            "WordPress annual license (promo)",
+            "Basic $49.50/yr promo",
+            "$4.13/mo eq. promo ($8.29 renewal)",
+            "Basic renewal $99.50/yr; Plus $99.50/yr; Pro $199.50/yr"
+          ],
+          [
+            "Fluent Forms",
+            "WordPress plugin (unverified here)",
+            "Not in verified 35-tool snapshot",
+            "N/A",
+            "Check https://fluentforms.com directly for current annual tiers"
+          ]
+        ]
+      },
+      "bullets": [
+        "First-year vs Year 2 check: WPForms Basic ($49.50/yr promo) beats Gravity Forms Basic ($59/yr) in Year 1 by $9.50, but at the listed $99.50/yr renewal rate WPForms Basic runs $40.50/yr above Gravity Forms Basic.",
+        "Fluent Forms transparency note: Fluent Forms appears in the broader GridAvocet vendor candidate list and WordPress buyer scenario, but does not have a live-verified 2026 USD rate card inside the 35-tool snapshot. Verify pricing directly on fluentforms.com before finalizing budgets.",
+        "WordPress vs hosted SaaS: Even Gravity Forms Elite ($259/yr) costs less per year than a single annual subscription to Typeform Basic ($336/yr) or Jotform Bronze ($408/yr), though hosting and engineering time are separate costs."
+      ]
+    },
+    {
+      "heading": "Checklist Before Committing to Annual Billing",
+      "bullets": [
+        "Separate editors from viewers: On per-seat databases (Airtable, SmartSuite, Baserow, NocoDB, Rows), verify which collaborators require paid seats before signing an annual contract.",
+        "Match form response spikes to tier ceilings: Compare peak-month intake against caps like Typeform Basic (100 responses/mo) or Jotform Starter (100 submissions/mo) so campaigns do not stall mid-month.",
+        "Model Year 2 renewal totals: Confirm whether a quoted price is a first-year promo (such as WPForms Basic at $49.50/yr renewing at $99.50/yr) rather than a recurring annual base.",
+        "Evaluate open-source self-hosting only with clean SPDX terms: GridAvocet separately audits 19 clean-SPDX open-source repositories — including spreadsheet databases Grist (Apache-2.0) and Mathesar (GPL-3.0) and form tools react-jsonschema-form (Apache-2.0), HeyForm (AGPL-3.0), SurveyJS (MIT), FormKit (MIT), and Form.io (OSL-3.0) — in the 2026 Open-Source No-Code & Forms SPDX Audit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 10-seat Airtable Team plan cost compared to SmartSuite, NocoDB, Baserow, and Rows in 2026?",
+      "a": "On annual billing, 10 paid seats cost $200/mo ($2,400/yr) on Airtable Team ($20/seat), $150/mo ($1,800/yr) on SmartSuite Team ($15/seat), $120/mo ($1,440/yr) on NocoDB Plus ($12/seat), $100/mo ($1,200/yr) on Baserow Premium ($10/user), and $60/mo ($720/yr) on Rows Plus ($6/user)."
+    },
+    {
+      "q": "How do Fillout and Tally compare against Typeform on entry pricing?",
+      "a": "Typeform Basic starts at $28/mo annual ($39 monthly) with 100 responses/mo and no free tier listed. Fillout offers a $0 free tier with unlimited seats and 1,000 responses/mo, then Starter at $15/mo annual ($180/yr), Pro at $40/mo, and Business at $75/mo. Tally offers a $0 free tier with unlimited forms, then Pro at $24/mo annual ($29 monthly) and Business at $74/mo annual."
+    },
+    {
+      "q": "Why is no dollar price listed for Fluent Forms in this guide?",
+      "a": "GridAvocet only prints USD figures from its 35 live-verified 2026 rate cards. Fluent Forms is tracked as a candidate WordPress form plugin (https://fluentforms.com) without a verified USD rate card in the 2026-12-25 snapshot, so no estimated price is invented here."
+    },
+    {
+      "q": "Between Gravity Forms and WPForms, which WordPress annual license costs less in Year 2?",
+      "a": "Based on verified 2026 rate cards, WPForms Basic starts at $49.50/yr promo but renews at $99.50/yr, while Gravity Forms Basic lists at $59/yr with no separate promo-to-renewal jump shown. Check each vendor checkout page for current renewal terms before purchasing."
+    },
+    {
+      "q": "When should a team pick Sheety or SheetDB instead of Airtable or NocoDB?",
+      "a": "Choose Sheety (Basic $9.99/mo flat) or SheetDB (Pro $25.49/mo annual flat) when you already keep data in spreadsheets and only need a flat-priced REST API bridge without paying per-seat workspace licenses for collaborators."
+    }
+  ],
+  "sources": [
+    { "label": "GridAvocet Directory", "url": "https://gridavocet.windseed.app" },
+    { "label": "Airtable Pricing", "url": "https://airtable.com/pricing" },
+    { "label": "SmartSuite Pricing", "url": "https://www.smartsuite.com/pricing" },
+    { "label": "Baserow Pricing", "url": "https://baserow.io/pricing" },
+    { "label": "NocoDB Pricing", "url": "https://nocodb.com/pricing" },
+    { "label": "Rows Pricing", "url": "https://rows.com/pricing" },
+    { "label": "Sheety Pricing", "url": "https://sheety.co/pricing" },
+    { "label": "SheetDB Pricing", "url": "https://sheetdb.io/pricing" },
+    { "label": "Typeform Pricing", "url": "https://www.typeform.com/pricing/" },
+    { "label": "Fillout Pricing", "url": "https://www.fillout.com/pricing" },
+    { "label": "Tally Pricing", "url": "https://tally.so/pricing" },
+    { "label": "Jotform Pricing", "url": "https://www.jotform.com/pricing/" },
+    { "label": "Paperform Pricing", "url": "https://paperform.co/pricing/" },
+    { "label": "Cognito Forms Pricing", "url": "https://www.cognitoforms.com/pricing" },
+    { "label": "Formsite Pricing", "url": "https://www.formsite.com/pricing.html" },
+    { "label": "Wufoo Pricing", "url": "https://www.wufoo.com/pricing/" },
+    { "label": "Youform Pricing", "url": "https://youform.com/pricing" },
+    { "label": "Formspree Plans", "url": "https://formspree.io/plans" },
+    { "label": "Gravity Forms Pricing", "url": "https://www.gravityforms.com/pricing/" },
+    { "label": "WPForms Pricing", "url": "https://wpforms.com/pricing/" },
+    { "label": "Fluent Forms (vendor site, unverified in 2026 snapshot)", "url": "https://fluentforms.com" }
+  ]
+}

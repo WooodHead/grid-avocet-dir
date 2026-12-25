@@ -1,0 +1,2168 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "adalo",
+      "name": "Adalo",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.adalo.com",
+      "pricingUrl": "https://www.adalo.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 52,
+        "monthlyRate": 65,
+        "freeTier": true,
+        "note": "Free $0; paid app plans start from $52/mo annual ($624/yr, $65 monthly); Team/Business up to $200/mo.",
+        "sourceUrl": "https://www.adalo.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://airtable.com",
+      "pricingUrl": "https://airtable.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Team",
+        "annualMonthly": 20,
+        "monthlyRate": 24,
+        "freeTier": true,
+        "note": "Free $0; Team $20/seat/mo annual ($24 monthly); Business $45/seat/mo annual; Enterprise Scale custom.",
+        "sourceUrl": "https://airtable.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "baserow",
+      "name": "Baserow",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://baserow.io",
+      "pricingUrl": "https://baserow.io/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Premium",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0; Premium $10/user/mo annual ($12 monthly); Advanced $18/$22 per user/mo.",
+        "sourceUrl": "https://baserow.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bubble",
+      "name": "Bubble",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://bubble.io",
+      "pricingUrl": "https://bubble.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 32,
+        "monthlyRate": 39,
+        "freeTier": true,
+        "note": "Web Free $0; Starter $32/mo annual; Growth $119/mo annual; Team $349/mo annual (up to 20% off yearly).",
+        "sourceUrl": "https://bubble.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "budibase",
+      "name": "Budibase",
+      "cat": "internal-tools",
+      "model": "freemium",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://budibase.com",
+      "pricingUrl": "https://budibase.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 299,
+        "monthlyRate": 299,
+        "freeTier": true,
+        "note": "Free $0; cloud Business/Pro tiers listed up to $299/mo flat plus creator/user add-ons.",
+        "sourceUrl": "https://budibase.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "caspio",
+      "name": "Caspio",
+      "cat": "nocode-app-builders",
+      "model": "commercial",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.caspio.com",
+      "pricingUrl": "https://www.caspio.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Explore",
+        "annualMonthly": 270,
+        "monthlyRate": 300,
+        "freeTier": false,
+        "note": "Starts at $270/mo annual ($300 monthly); Build $540/$600 monthly.",
+        "sourceUrl": "https://www.caspio.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "cognito-forms",
+      "name": "Cognito Forms",
+      "cat": "form-builders",
+      "model": "commercial",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.cognitoforms.com",
+      "pricingUrl": "https://www.cognitoforms.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 24,
+        "monthlyRate": 25,
+        "freeTier": false,
+        "note": "Pro starts at $24–$25/mo; Team $50–$62/mo; Enterprise $100–$199/mo.",
+        "sourceUrl": "https://www.cognitoforms.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fillout",
+      "name": "Fillout",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.fillout.com",
+      "pricingUrl": "https://www.fillout.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 15,
+        "monthlyRate": 19,
+        "freeTier": true,
+        "note": "Free $0 (unlimited seats, 1,000 responses/mo); Starter $15/mo annual ($180/yr); Pro $40/mo ($480/yr); Business $75/mo ($900/yr).",
+        "sourceUrl": "https://www.fillout.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "flutterflow",
+      "name": "FlutterFlow",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.flutterflow.io",
+      "pricingUrl": "https://www.flutterflow.io/pricing",
+      "rate": {
+        "unit": "per_builder",
+        "planName": "Standard",
+        "annualMonthly": 29,
+        "monthlyRate": 39,
+        "freeTier": true,
+        "note": "Free $0; Standard $29/mo annual ($39 monthly); Pro $60/mo annual ($80 monthly).",
+        "sourceUrl": "https://www.flutterflow.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "formsite",
+      "name": "Formsite",
+      "cat": "form-builders",
+      "model": "commercial",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.formsite.com",
+      "pricingUrl": "https://www.formsite.com/pricing.html",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Deluxe",
+        "annualMonthly": 21,
+        "monthlyRate": 21,
+        "freeTier": false,
+        "note": "Deluxe $21/mo annual ($249.95/yr); Pro 1 $34/mo ($399.95/yr); Pro 2 $59/mo ($699.95/yr).",
+        "sourceUrl": "https://www.formsite.com/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "formspree",
+      "name": "Formspree",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formspree.io",
+      "pricingUrl": "https://formspree.io/plans",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Personal",
+        "annualMonthly": 10,
+        "monthlyRate": 15,
+        "freeTier": true,
+        "note": "Free $0; Personal $10/mo annual ($120/yr, $15 monthly); Professional $20/$30; Business $60/$90.",
+        "sourceUrl": "https://formspree.io/plans",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "glide",
+      "name": "Glide",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.glideapps.com",
+      "pricingUrl": "https://www.glideapps.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free $0 (2 members); Basic $25/mo (100 credits); Plus $50/mo; Pro $125/mo.",
+        "sourceUrl": "https://www.glideapps.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gravity-forms",
+      "name": "Gravity Forms",
+      "cat": "form-builders",
+      "model": "commercial",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.gravityforms.com",
+      "pricingUrl": "https://www.gravityforms.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 4.92,
+        "monthlyRate": 4.92,
+        "freeTier": false,
+        "note": "WordPress annual license: Basic $59/yr ($4.92/mo eq.); Pro $159/yr; Elite $259/yr.",
+        "sourceUrl": "https://www.gravityforms.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "jet-admin",
+      "name": "Jet Admin",
+      "cat": "internal-tools",
+      "model": "freemium",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.jetadmin.io",
+      "pricingUrl": "https://www.jetadmin.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free $0; Starter $20/mo annual ($25 monthly); Growth $75/$89 monthly.",
+        "sourceUrl": "https://www.jetadmin.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "jotform",
+      "name": "Jotform",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.jotform.com",
+      "pricingUrl": "https://www.jotform.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Bronze",
+        "annualMonthly": 34,
+        "monthlyRate": 39,
+        "freeTier": true,
+        "note": "Starter $0 (5 forms, 100 submissions/mo); Bronze $34/mo annual ($39 monthly); Silver $49; Gold $99–$129.",
+        "sourceUrl": "https://www.jotform.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "knack",
+      "name": "Knack",
+      "cat": "nocode-app-builders",
+      "model": "commercial",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.knack.com",
+      "pricingUrl": "https://www.knack.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 49,
+        "monthlyRate": 59,
+        "freeTier": false,
+        "note": "Plans start from $49/mo annual ($59 monthly); higher record tiers $110–$300/mo.",
+        "sourceUrl": "https://www.knack.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "miniextensions",
+      "name": "miniExtensions",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://miniextensions.com",
+      "pricingUrl": "https://miniextensions.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential",
+        "annualMonthly": 19,
+        "monthlyRate": 29,
+        "freeTier": true,
+        "note": "Free $0; Essential $19/mo annual ($29 monthly); Pro $69/$89; Business $149/$189.",
+        "sourceUrl": "https://miniextensions.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "nocodb",
+      "name": "NocoDB",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://nocodb.com",
+      "pricingUrl": "https://nocodb.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Plus",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0; Plus $12/seat/mo ($108/mo 9-seat example); Business $24/seat/mo; Enterprise $45/seat/mo.",
+        "sourceUrl": "https://nocodb.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "noloco",
+      "name": "Noloco",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://noloco.io",
+      "pricingUrl": "https://noloco.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 65,
+        "monthlyRate": 79,
+        "freeTier": true,
+        "note": "Free $0; paid plans from $65/mo annual ($79 monthly); +$5–$6/extra seat.",
+        "sourceUrl": "https://noloco.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "paperform",
+      "name": "Paperform",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://paperform.co",
+      "pricingUrl": "https://paperform.co/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free $0; paid plans from $20/mo annual ($25 monthly) and $49/mo.",
+        "sourceUrl": "https://paperform.co/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "retool",
+      "name": "Retool",
+      "cat": "internal-tools",
+      "model": "freemium",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://retool.com",
+      "pricingUrl": "https://retool.com/pricing",
+      "rate": {
+        "unit": "dual_seat",
+        "planName": "Team",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "freeTier": true,
+        "note": "Free $0 (5 users); Team $10/builder + $5/internal user/mo annual; Business $50/builder + $15/user/mo annual.",
+        "sourceUrl": "https://retool.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "endUserAnnual": 5,
+        "endUserMonthly": 6
+      }
+    },
+    {
+      "slug": "rows-com",
+      "name": "Rows",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://rows.com",
+      "pricingUrl": "https://rows.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Plus",
+        "annualMonthly": 6,
+        "monthlyRate": 8,
+        "freeTier": true,
+        "note": "Free $0; Plus $6/user/mo annual ($8 monthly); Pro $59/$79 monthly.",
+        "sourceUrl": "https://rows.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sheetdb",
+      "name": "SheetDB",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://sheetdb.io",
+      "pricingUrl": "https://sheetdb.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 25.49,
+        "monthlyRate": 29.99,
+        "freeTier": true,
+        "note": "Free $0; Pro $25.49/mo annual ($29.99 monthly); Business $42.49/$49.99; Scale $110.49/$129.99.",
+        "sourceUrl": "https://sheetdb.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sheety",
+      "name": "Sheety",
+      "cat": "spreadsheet-databases",
+      "model": "freemium",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://sheety.co",
+      "pricingUrl": "https://sheety.co/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 9.99,
+        "monthlyRate": 9.99,
+        "freeTier": true,
+        "note": "Free $0; Basic $9.99/mo; Pro $29.99/mo; Business $49/mo; Enterprise $79.99/mo.",
+        "sourceUrl": "https://sheety.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "smartsuite",
+      "name": "SmartSuite",
+      "cat": "spreadsheet-databases",
+      "model": "commercial",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.smartsuite.com",
+      "pricingUrl": "https://www.smartsuite.com/pricing",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Team",
+        "annualMonthly": 15,
+        "monthlyRate": 20,
+        "freeTier": false,
+        "note": "Team $15/seat/mo annual ($20 monthly); Pro $32/$36; Enterprise $54/seat/mo.",
+        "sourceUrl": "https://www.smartsuite.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "softr",
+      "name": "Softr",
+      "cat": "client-portals",
+      "model": "freemium",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.softr.io",
+      "pricingUrl": "https://www.softr.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 99,
+        "monthlyRate": 119,
+        "freeTier": true,
+        "note": "Free $0; Basic $19/mo annual; Pro $99/mo annual; Business $329/mo annual (2 months off yearly).",
+        "sourceUrl": "https://www.softr.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "stacker",
+      "name": "Stacker",
+      "cat": "nocode-app-builders",
+      "model": "commercial",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.stackerhq.com",
+      "pricingUrl": "https://www.stackerhq.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 79,
+        "monthlyRate": 79,
+        "freeTier": false,
+        "note": "Published flat tiers: $79/mo, $179/mo, and $349/mo.",
+        "sourceUrl": "https://www.stackerhq.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tally-so",
+      "name": "Tally",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://tally.so",
+      "pricingUrl": "https://tally.so/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 24,
+        "monthlyRate": 29,
+        "freeTier": true,
+        "note": "Free $0 (unlimited forms); Pro $24/mo annual; Business $74/mo annual.",
+        "sourceUrl": "https://tally.so/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "typeform",
+      "name": "Typeform",
+      "cat": "form-builders",
+      "model": "commercial",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.typeform.com",
+      "pricingUrl": "https://www.typeform.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 28,
+        "monthlyRate": 39,
+        "freeTier": false,
+        "note": "Basic $28/mo annual (100 responses/mo, save 30%); Plus $56/mo annual.",
+        "sourceUrl": "https://www.typeform.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ui-bakery",
+      "name": "UI Bakery",
+      "cat": "internal-tools",
+      "model": "freemium",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://uibakery.io",
+      "pricingUrl": "https://uibakery.io/pricing",
+      "rate": {
+        "unit": "per_builder",
+        "planName": "Standard",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free $0; paid builder tiers start at $20/mo annual ($25 monthly) and $35–$40/mo.",
+        "sourceUrl": "https://uibakery.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "weweb",
+      "name": "WeWeb",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.weweb.io",
+      "pricingUrl": "https://www.weweb.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential",
+        "annualMonthly": 20,
+        "monthlyRate": 25,
+        "freeTier": true,
+        "note": "Free $0; paid workspace plans start from $20/mo.",
+        "sourceUrl": "https://www.weweb.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "wpforms",
+      "name": "WPForms",
+      "cat": "form-builders",
+      "model": "commercial",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://wpforms.com",
+      "pricingUrl": "https://wpforms.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 4.13,
+        "monthlyRate": 8.29,
+        "freeTier": false,
+        "note": "WordPress annual license promo: Basic $49.50/yr ($99.50 renewal); Plus $99.50/yr; Pro $199.50/yr.",
+        "sourceUrl": "https://wpforms.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "wufoo",
+      "name": "Wufoo",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.wufoo.com",
+      "pricingUrl": "https://www.wufoo.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 16.25,
+        "monthlyRate": 16.25,
+        "freeTier": true,
+        "note": "Free $0; Starter $195/yr (~$16.25/mo); Professional $399/yr (~$33.25/mo); Advanced $999/yr.",
+        "sourceUrl": "https://www.wufoo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "xano",
+      "name": "Xano",
+      "cat": "nocode-app-builders",
+      "model": "freemium",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.xano.com",
+      "pricingUrl": "https://www.xano.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Launch",
+        "annualMonthly": 85,
+        "monthlyRate": 99,
+        "freeTier": true,
+        "note": "Free $0; Launch $85/mo annual ($99 monthly); Scale $224/$249 monthly.",
+        "sourceUrl": "https://www.xano.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "youform",
+      "name": "Youform",
+      "cat": "form-builders",
+      "model": "freemium",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://youform.com",
+      "pricingUrl": "https://youform.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 20,
+        "monthlyRate": 29,
+        "freeTier": true,
+        "note": "Free $0; Pro $20/mo annual ($240/yr, $29 monthly); Agency $60/mo annual ($89 monthly).",
+        "sourceUrl": "https://youform.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pocketbase-oss",
+      "name": "PocketBase",
+      "cat": "nocode-app-builders",
+      "model": "oss",
+      "desc": "Open Source realtime backend in 1 file",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "pricingUrl": "https://github.com/pocketbase/pocketbase",
+      "rate": null,
+      "oss": {
+        "repo": "pocketbase/pocketbase",
+        "license": "MIT",
+        "stars": 61603,
+        "pushedAt": "2026-10-26",
+        "archived": true
+      }
+    },
+    {
+      "slug": "tooljet-oss",
+      "name": "ToolJet",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "Open-source foundation of ToolJet AI - the enterprise app generation platform.",
+      "url": "https://github.com/ToolJet/ToolJet",
+      "pricingUrl": "https://github.com/ToolJet/ToolJet",
+      "rate": null,
+      "oss": {
+        "repo": "ToolJet/ToolJet",
+        "license": "AGPL-3.0",
+        "stars": 41408,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "appsmith-oss",
+      "name": "Appsmith",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "Platform to build admin panels, internal tools, and dashboards. Integrates with.",
+      "url": "https://github.com/appsmithorg/appsmith",
+      "pricingUrl": "https://github.com/appsmithorg/appsmith",
+      "rate": null,
+      "oss": {
+        "repo": "appsmithorg/appsmith",
+        "license": "Apache-2.0",
+        "stars": 41405,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "refine-oss",
+      "name": "Refine",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "A React Framework for building  internal tools, admin panels, dashboards & B2B.",
+      "url": "https://github.com/refinedev/refine",
+      "pricingUrl": "https://github.com/refinedev/refine",
+      "rate": null,
+      "oss": {
+        "repo": "refinedev/refine",
+        "license": "MIT",
+        "stars": 36170,
+        "pushedAt": "2026-09-10"
+      }
+    },
+    {
+      "slug": "filament-oss",
+      "name": "Filament",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "An open-source framework for building polished, maintainable business software.",
+      "url": "https://github.com/filamentphp/filament",
+      "pricingUrl": "https://github.com/filamentphp/filament",
+      "rate": null,
+      "oss": {
+        "repo": "filamentphp/filament",
+        "license": "MIT",
+        "stars": 32779,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "react-admin-oss",
+      "name": "React Admin",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "A frontend Framework for single-page applications on top of REST/GraphQL APIs,.",
+      "url": "https://github.com/marmelab/react-admin",
+      "pricingUrl": "https://github.com/marmelab/react-admin",
+      "rate": null,
+      "oss": {
+        "repo": "marmelab/react-admin",
+        "license": "MIT",
+        "stars": 27031,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "rjsf-oss",
+      "name": "react-jsonschema-form",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "A React component for building Web forms from JSON Schema.",
+      "url": "https://github.com/rjsf-team/react-jsonschema-form",
+      "pricingUrl": "https://github.com/rjsf-team/react-jsonschema-form",
+      "rate": null,
+      "oss": {
+        "repo": "rjsf-team/react-jsonschema-form",
+        "license": "Apache-2.0",
+        "stars": 15956,
+        "pushedAt": "2026-12-18"
+      }
+    },
+    {
+      "slug": "illa-oss",
+      "name": "ILLA Builder",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "Low-code platform allows you to build business apps, enables you to quickly.",
+      "url": "https://github.com/illacloud/illa-builder",
+      "pricingUrl": "https://github.com/illacloud/illa-builder",
+      "rate": null,
+      "oss": {
+        "repo": "illacloud/illa-builder",
+        "license": "Apache-2.0",
+        "stars": 12377,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "grist-oss",
+      "name": "Grist",
+      "cat": "spreadsheet-databases",
+      "model": "oss",
+      "desc": "Grist is the evolution of spreadsheets.",
+      "url": "https://github.com/gristlabs/grist-core",
+      "pricingUrl": "https://github.com/gristlabs/grist-core",
+      "rate": null,
+      "oss": {
+        "repo": "gristlabs/grist-core",
+        "license": "Apache-2.0",
+        "stars": 12250,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "heyform-oss",
+      "name": "HeyForm",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "Open-Source Form Builder",
+      "url": "https://github.com/heyform/heyform",
+      "pricingUrl": "https://github.com/heyform/heyform",
+      "rate": null,
+      "oss": {
+        "repo": "heyform/heyform",
+        "license": "AGPL-3.0",
+        "stars": 9126,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "adminjs-oss",
+      "name": "AdminJS",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "AdminJS is an admin panel for apps written in node.js",
+      "url": "https://github.com/SoftwareBrothers/adminjs",
+      "pricingUrl": "https://github.com/SoftwareBrothers/adminjs",
+      "rate": null,
+      "oss": {
+        "repo": "SoftwareBrothers/adminjs",
+        "license": "MIT",
+        "stars": 9005,
+        "pushedAt": "2025-07-15"
+      }
+    },
+    {
+      "slug": "openblocks-oss",
+      "name": "Openblocks",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "🔥 🔥 🔥 The Open Source Retool Alternative",
+      "url": "https://github.com/openblocks-dev/openblocks",
+      "pricingUrl": "https://github.com/openblocks-dev/openblocks",
+      "rate": null,
+      "oss": {
+        "repo": "openblocks-dev/openblocks",
+        "license": "AGPL-3.0",
+        "stars": 6246,
+        "pushedAt": "2023-10-19"
+      }
+    },
+    {
+      "slug": "mathesar-oss",
+      "name": "Mathesar",
+      "cat": "spreadsheet-databases",
+      "model": "oss",
+      "desc": "An intuitive spreadsheet-like interface that lets users of all technical skill.",
+      "url": "https://github.com/mathesar-foundation/mathesar",
+      "pricingUrl": "https://github.com/mathesar-foundation/mathesar",
+      "rate": null,
+      "oss": {
+        "repo": "mathesar-foundation/mathesar",
+        "license": "GPL-3.0",
+        "stars": 5216,
+        "pushedAt": "2026-12-24"
+      }
+    },
+    {
+      "slug": "surveyjs-oss",
+      "name": "SurveyJS",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "Open-source JavaScript form library for React, Angular, Vue, and plain.",
+      "url": "https://github.com/surveyjs/survey-library",
+      "pricingUrl": "https://github.com/surveyjs/survey-library",
+      "rate": null,
+      "oss": {
+        "repo": "surveyjs/survey-library",
+        "license": "MIT",
+        "stars": 4953,
+        "pushedAt": "2026-12-25"
+      }
+    },
+    {
+      "slug": "formkit-oss",
+      "name": "FormKit",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "The form framework for coding agents",
+      "url": "https://github.com/formkit/formkit",
+      "pricingUrl": "https://github.com/formkit/formkit",
+      "rate": null,
+      "oss": {
+        "repo": "formkit/formkit",
+        "license": "MIT",
+        "stars": 4795,
+        "pushedAt": "2026-11-24"
+      }
+    },
+    {
+      "slug": "lowdefy-oss",
+      "name": "Lowdefy",
+      "cat": "internal-tools",
+      "model": "oss",
+      "desc": "Build apps that AI can generate, humans can review, and teams can maintain..",
+      "url": "https://github.com/lowdefy/lowdefy",
+      "pricingUrl": "https://github.com/lowdefy/lowdefy",
+      "rate": null,
+      "oss": {
+        "repo": "lowdefy/lowdefy",
+        "license": "Apache-2.0",
+        "stars": 3032,
+        "pushedAt": "2026-12-23"
+      }
+    },
+    {
+      "slug": "ohmyform-oss",
+      "name": "OhMyForm",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "✏️ Free open source alternative to TypeForm, TellForm, or Google Forms ⛺",
+      "url": "https://github.com/ohmyform/ohmyform",
+      "pricingUrl": "https://github.com/ohmyform/ohmyform",
+      "rate": null,
+      "oss": {
+        "repo": "ohmyform/ohmyform",
+        "license": "AGPL-3.0",
+        "stars": 2879,
+        "pushedAt": "2024-10-31",
+        "archived": true
+      }
+    },
+    {
+      "slug": "formio-oss",
+      "name": "Form.io",
+      "cat": "form-builders",
+      "model": "oss",
+      "desc": "A Form and Data Management Platform for Progressive Web Applications.",
+      "url": "https://github.com/formio/formio",
+      "pricingUrl": "https://github.com/formio/formio",
+      "rate": null,
+      "oss": {
+        "repo": "formio/formio",
+        "license": "OSL-3.0",
+        "stars": 2329,
+        "pushedAt": "2026-11-18"
+      }
+    },
+    {
+      "slug": "saltcorn-oss",
+      "name": "Saltcorn",
+      "cat": "nocode-app-builders",
+      "model": "oss",
+      "desc": "Free and open source no-code application builder",
+      "url": "https://github.com/saltcorn/saltcorn",
+      "pricingUrl": "https://github.com/saltcorn/saltcorn",
+      "rate": null,
+      "oss": {
+        "repo": "saltcorn/saltcorn",
+        "license": "MIT",
+        "stars": 2104,
+        "pushedAt": "2026-12-16"
+      }
+    },
+    {
+      "slug": "123formbuilder",
+      "name": "123FormBuilder",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.123formbuilder.com",
+      "pricingUrl": "https://www.123formbuilder.com",
+      "rate": null
+    },
+    {
+      "slug": "nuvla-alt-abstra",
+      "name": "Abstra",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.abstra.io",
+      "pricingUrl": "https://www.abstra.io",
+      "rate": null
+    },
+    {
+      "slug": "agency-handy",
+      "name": "Agency Handy",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.agencyhandy.com",
+      "pricingUrl": "https://www.agencyhandy.com",
+      "rate": null
+    },
+    {
+      "slug": "agiled",
+      "name": "Agiled",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://agiled.app",
+      "pricingUrl": "https://agiled.app",
+      "rate": null
+    },
+    {
+      "slug": "ahsuite",
+      "name": "Ahsuite",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://ahsuite.com",
+      "pricingUrl": "https://ahsuite.com",
+      "rate": null
+    },
+    {
+      "slug": "anvil-works",
+      "name": "Anvil",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://anvil.works",
+      "pricingUrl": "https://anvil.works",
+      "rate": null
+    },
+    {
+      "slug": "anytype-db",
+      "name": "Anytype Spaces",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://anytype.io",
+      "pricingUrl": "https://anytype.io",
+      "rate": null
+    },
+    {
+      "slug": "appwrite-sites",
+      "name": "AppMaster",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://appmaster.io",
+      "pricingUrl": "https://appmaster.io",
+      "rate": null
+    },
+    {
+      "slug": "copilot-portal",
+      "name": "Assembly (Copilot)",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.assembly.com",
+      "pricingUrl": "https://www.assembly.com",
+      "rate": null
+    },
+    {
+      "slug": "backendless",
+      "name": "Backendless",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://backendless.com",
+      "pricingUrl": "https://backendless.com",
+      "rate": null
+    },
+    {
+      "slug": "base44",
+      "name": "Base44",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://base44.com",
+      "pricingUrl": "https://base44.com",
+      "rate": null
+    },
+    {
+      "slug": "clutch-io",
+      "name": "Basedash",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.basedash.com",
+      "pricingUrl": "https://www.basedash.com",
+      "rate": null
+    },
+    {
+      "slug": "basin",
+      "name": "Basin",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://usebasin.com",
+      "pricingUrl": "https://usebasin.com",
+      "rate": null
+    },
+    {
+      "slug": "bildr",
+      "name": "Bildr",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.bildr.com",
+      "pricingUrl": "https://www.bildr.com",
+      "rate": null
+    },
+    {
+      "slug": "bolt-new",
+      "name": "Bolt.new",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://bolt.new",
+      "pricingUrl": "https://bolt.new",
+      "rate": null
+    },
+    {
+      "slug": "bonsai-portal",
+      "name": "Bonsai",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.hellobonsai.com",
+      "pricingUrl": "https://www.hellobonsai.com",
+      "rate": null
+    },
+    {
+      "slug": "bravo-studio",
+      "name": "Bravo Studio",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.bravostudio.app",
+      "pricingUrl": "https://www.bravostudio.app",
+      "rate": null
+    },
+    {
+      "slug": "bullet-so",
+      "name": "Bullet.so",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://bullet.so",
+      "pricingUrl": "https://bullet.so",
+      "rate": null
+    },
+    {
+      "slug": "canopy-portal",
+      "name": "Canopy",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.getcanopy.com",
+      "pricingUrl": "https://www.getcanopy.com",
+      "rate": null
+    },
+    {
+      "slug": "causal-app",
+      "name": "Causal",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://causal.app",
+      "pricingUrl": "https://causal.app",
+      "rate": null
+    },
+    {
+      "slug": "clappia",
+      "name": "Clappia",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.clappia.com",
+      "pricingUrl": "https://www.clappia.com",
+      "rate": null
+    },
+    {
+      "slug": "filemaker",
+      "name": "Claris FileMaker",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.claris.com/filemaker/",
+      "pricingUrl": "https://www.claris.com/filemaker/",
+      "rate": null
+    },
+    {
+      "slug": "clickup-db",
+      "name": "ClickUp Tables",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://clickup.com/features/table-view",
+      "pricingUrl": "https://clickup.com/features/table-view",
+      "rate": null
+    },
+    {
+      "slug": "taxdome-skip-kahoot",
+      "name": "Client Portal (WP)",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://client-portal.io",
+      "pricingUrl": "https://client-portal.io",
+      "rate": null
+    },
+    {
+      "slug": "clinked",
+      "name": "Clinked",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://clinked.com",
+      "pricingUrl": "https://clinked.com",
+      "rate": null
+    },
+    {
+      "slug": "coefficient",
+      "name": "Coefficient",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://coefficient.io",
+      "pricingUrl": "https://coefficient.io",
+      "rate": null
+    },
+    {
+      "slug": "coupler-io",
+      "name": "Coupler.io",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.coupler.io",
+      "pricingUrl": "https://www.coupler.io",
+      "rate": null
+    },
+    {
+      "slug": "create-xyz",
+      "name": "Create",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.create.xyz",
+      "pricingUrl": "https://www.create.xyz",
+      "rate": null
+    },
+    {
+      "slug": "deftform",
+      "name": "Deftform",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://deftform.com",
+      "pricingUrl": "https://deftform.com",
+      "rate": null
+    },
+    {
+      "slug": "directus-cloud",
+      "name": "Directus",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://directus.io",
+      "pricingUrl": "https://directus.io",
+      "rate": null
+    },
+    {
+      "slug": "dock-us",
+      "name": "Dock",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.dock.us",
+      "pricingUrl": "https://www.dock.us",
+      "rate": null
+    },
+    {
+      "slug": "draftbit",
+      "name": "Draftbit",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://draftbit.com",
+      "pricingUrl": "https://draftbit.com",
+      "rate": null
+    },
+    {
+      "slug": "drona-hq",
+      "name": "DronaHQ",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.dronahq.com",
+      "pricingUrl": "https://www.dronahq.com",
+      "rate": null
+    },
+    {
+      "slug": "dubsado",
+      "name": "Dubsado",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.dubsado.com",
+      "pricingUrl": "https://www.dubsado.com",
+      "rate": null
+    },
+    {
+      "slug": "dynaboard",
+      "name": "Dynaboard",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://dynaboard.com",
+      "pricingUrl": "https://dynaboard.com",
+      "rate": null
+    },
+    {
+      "slug": "feathery",
+      "name": "Feathery",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.feathery.io",
+      "pricingUrl": "https://www.feathery.io",
+      "rate": null
+    },
+    {
+      "slug": "flowlu",
+      "name": "Flowlu",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.flowlu.com",
+      "pricingUrl": "https://www.flowlu.com",
+      "rate": null
+    },
+    {
+      "slug": "forest-admin",
+      "name": "Forest Admin",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.forestadmin.com",
+      "pricingUrl": "https://www.forestadmin.com",
+      "rate": null
+    },
+    {
+      "slug": "form-taxi",
+      "name": "Form.taxi",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://form.taxi",
+      "pricingUrl": "https://form.taxi",
+      "rate": null
+    },
+    {
+      "slug": "formbold",
+      "name": "FormBold",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formbold.com",
+      "pricingUrl": "https://formbold.com",
+      "rate": null
+    },
+    {
+      "slug": "formbricks",
+      "name": "Formbricks",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formbricks.com",
+      "pricingUrl": "https://formbricks.com",
+      "rate": null
+    },
+    {
+      "slug": "formidable",
+      "name": "Formidable Forms",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formidableforms.com",
+      "pricingUrl": "https://formidableforms.com",
+      "rate": null
+    },
+    {
+      "slug": "formkeep",
+      "name": "FormKeep",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formkeep.com",
+      "pricingUrl": "https://formkeep.com",
+      "rate": null
+    },
+    {
+      "slug": "formstack",
+      "name": "Formstack",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.formstack.com",
+      "pricingUrl": "https://www.formstack.com",
+      "rate": null
+    },
+    {
+      "slug": "formsubmit",
+      "name": "FormSubmit",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://formsubmit.co",
+      "pricingUrl": "https://formsubmit.co",
+      "rate": null
+    },
+    {
+      "slug": "fusebase",
+      "name": "FuseBase",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://thefusebase.com",
+      "pricingUrl": "https://thefusebase.com",
+      "rate": null
+    },
+    {
+      "slug": "getform",
+      "name": "Getform",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://getform.io",
+      "pricingUrl": "https://getform.io",
+      "rate": null
+    },
+    {
+      "slug": "gigasheet",
+      "name": "Gigasheet",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.gigasheet.com",
+      "pricingUrl": "https://www.gigasheet.com",
+      "rate": null
+    },
+    {
+      "slug": "glasscubes",
+      "name": "Glasscubes",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.glasscubes.com",
+      "pricingUrl": "https://www.glasscubes.com",
+      "rate": null
+    },
+    {
+      "slug": "flutter-alt-goodbarber",
+      "name": "GoodBarber",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.goodbarber.com",
+      "pricingUrl": "https://www.goodbarber.com",
+      "rate": null
+    },
+    {
+      "slug": "appsheet",
+      "name": "Google AppSheet",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://about.appsheet.com",
+      "pricingUrl": "https://about.appsheet.com",
+      "rate": null
+    },
+    {
+      "slug": "google-forms",
+      "name": "Google Forms",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://workspace.google.com/products/forms/",
+      "pricingUrl": "https://workspace.google.com/products/forms/",
+      "rate": null
+    },
+    {
+      "slug": "gradio-app",
+      "name": "Gradio",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.gradio.app",
+      "pricingUrl": "https://www.gradio.app",
+      "rate": null
+    },
+    {
+      "slug": "grid-is",
+      "name": "GRID",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://grid.is",
+      "pricingUrl": "https://grid.is",
+      "rate": null
+    },
+    {
+      "slug": "honeybook",
+      "name": "HoneyBook",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.honeybook.com",
+      "pricingUrl": "https://www.honeybook.com",
+      "rate": null
+    },
+    {
+      "slug": "huddle-portal",
+      "name": "Huddle",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.huddle.com",
+      "pricingUrl": "https://www.huddle.com",
+      "rate": null
+    },
+    {
+      "slug": "kintone",
+      "name": "Kintone",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://kintone.com",
+      "pricingUrl": "https://kintone.com",
+      "rate": null
+    },
+    {
+      "slug": "kissflow",
+      "name": "Kissflow",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://kissflow.com",
+      "pricingUrl": "https://kissflow.com",
+      "rate": null
+    },
+    {
+      "slug": "kitchen-co",
+      "name": "Kitchen.co",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://kitchen.co",
+      "pricingUrl": "https://kitchen.co",
+      "rate": null
+    },
+    {
+      "slug": "launchbay",
+      "name": "LaunchBay",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.launchbay.com",
+      "pricingUrl": "https://www.launchbay.com",
+      "rate": null
+    },
+    {
+      "slug": "manyrequests",
+      "name": "ManyRequests",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.manyrequests.com",
+      "pricingUrl": "https://www.manyrequests.com",
+      "rate": null
+    },
+    {
+      "slug": "memberstack",
+      "name": "Memberstack",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.memberstack.com",
+      "pricingUrl": "https://www.memberstack.com",
+      "rate": null
+    },
+    {
+      "slug": "mendix",
+      "name": "Mendix",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.mendix.com",
+      "pricingUrl": "https://www.mendix.com",
+      "rate": null
+    },
+    {
+      "slug": "power-apps",
+      "name": "Microsoft Power Apps",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-apps",
+      "pricingUrl": "https://www.microsoft.com/en-us/power-platform/products/power-apps",
+      "rate": null
+    },
+    {
+      "slug": "monday-db",
+      "name": "monday Work OS",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://monday.com",
+      "pricingUrl": "https://monday.com",
+      "rate": null
+    },
+    {
+      "slug": "moxie-app",
+      "name": "Moxie",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.withmoxie.com",
+      "pricingUrl": "https://www.withmoxie.com",
+      "rate": null
+    },
+    {
+      "slug": "moxo",
+      "name": "Moxo",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.moxo.com",
+      "pricingUrl": "https://www.moxo.com",
+      "rate": null
+    },
+    {
+      "slug": "ninox",
+      "name": "Ninox",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://ninox.com",
+      "pricingUrl": "https://ninox.com",
+      "rate": null
+    },
+    {
+      "slug": "baseten-skip-budi",
+      "name": "NocoBase",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.nocobase.com",
+      "pricingUrl": "https://www.nocobase.com",
+      "rate": null
+    },
+    {
+      "slug": "toddle",
+      "name": "Nordcraft (toddle)",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://nordcraft.com",
+      "pricingUrl": "https://nordcraft.com",
+      "rate": null
+    },
+    {
+      "slug": "onehub",
+      "name": "Onehub",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.onehub.com",
+      "pricingUrl": "https://www.onehub.com",
+      "rate": null
+    },
+    {
+      "slug": "onspring",
+      "name": "Onspring",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://onspring.com",
+      "pricingUrl": "https://onspring.com",
+      "rate": null
+    },
+    {
+      "slug": "opnform",
+      "name": "OpnForm",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://opnform.com",
+      "pricingUrl": "https://opnform.com",
+      "rate": null
+    },
+    {
+      "slug": "outsystems",
+      "name": "OutSystems",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.outsystems.com",
+      "pricingUrl": "https://www.outsystems.com",
+      "rate": null
+    },
+    {
+      "slug": "passion-io",
+      "name": "Passion.io",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://passion.io",
+      "pricingUrl": "https://passion.io",
+      "rate": null
+    },
+    {
+      "slug": "plasmics",
+      "name": "Plasmic",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.plasmic.app",
+      "pricingUrl": "https://www.plasmic.app",
+      "rate": null
+    },
+    {
+      "slug": "plutio",
+      "name": "Plutio",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.plutio.com",
+      "pricingUrl": "https://www.plutio.com",
+      "rate": null
+    },
+    {
+      "slug": "podio",
+      "name": "Podio",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.podio.com",
+      "pricingUrl": "https://www.podio.com",
+      "rate": null
+    },
+    {
+      "slug": "portal-io",
+      "name": "Pory",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://pory.io",
+      "pricingUrl": "https://pory.io",
+      "rate": null
+    },
+    {
+      "slug": "powersync",
+      "name": "PowerSync",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.powersync.com",
+      "pricingUrl": "https://www.powersync.com",
+      "rate": null
+    },
+    {
+      "slug": "quadratic",
+      "name": "Quadratic",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://quadratichq.com",
+      "pricingUrl": "https://quadratichq.com",
+      "rate": null
+    },
+    {
+      "slug": "quickbase",
+      "name": "Quickbase",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.quickbase.com",
+      "pricingUrl": "https://www.quickbase.com",
+      "rate": null
+    },
+    {
+      "slug": "reflex-dev",
+      "name": "Reflex",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://reflex.dev",
+      "pricingUrl": "https://reflex.dev",
+      "rate": null
+    },
+    {
+      "slug": "reform-app",
+      "name": "Reform",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.reform.app",
+      "pricingUrl": "https://www.reform.app",
+      "rate": null
+    },
+    {
+      "slug": "replit-apps",
+      "name": "Replit",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://replit.com",
+      "pricingUrl": "https://replit.com",
+      "rate": null
+    },
+    {
+      "slug": "retable-io",
+      "name": "Retable",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.retable.io",
+      "pricingUrl": "https://www.retable.io",
+      "rate": null
+    },
+    {
+      "slug": "rork",
+      "name": "Rork",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://rork.app",
+      "pricingUrl": "https://rork.app",
+      "rate": null
+    },
+    {
+      "slug": "appgyver",
+      "name": "SAP Build Apps",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.sap.com/products/technology-platform/low-code-app-builder.html",
+      "pricingUrl": "https://www.sap.com/products/technology-platform/low-code-app-builder.html",
+      "rate": null
+    },
+    {
+      "slug": "seatable",
+      "name": "SeaTable",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://seatable.io",
+      "pricingUrl": "https://seatable.io",
+      "rate": null
+    },
+    {
+      "slug": "portalize-skip-share",
+      "name": "ShareFile",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.sharefile.com",
+      "pricingUrl": "https://www.sharefile.com",
+      "rate": null
+    },
+    {
+      "slug": "sheet2api",
+      "name": "sheet2api",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://sheet2api.com",
+      "pricingUrl": "https://sheet2api.com",
+      "rate": null
+    },
+    {
+      "slug": "spreadsheet-com",
+      "name": "Sheetgo",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.sheetgo.com",
+      "pricingUrl": "https://www.sheetgo.com",
+      "rate": null
+    },
+    {
+      "slug": "shiny-posit",
+      "name": "Shiny (Posit)",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://shiny.posit.co",
+      "pricingUrl": "https://shiny.posit.co",
+      "rate": null
+    },
+    {
+      "slug": "smartsheet",
+      "name": "Smartsheet",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.smartsheet.com",
+      "pricingUrl": "https://www.smartsheet.com",
+      "rate": null
+    },
+    {
+      "slug": "smartvault",
+      "name": "SmartVault",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.smartvault.com",
+      "pricingUrl": "https://www.smartvault.com",
+      "rate": null
+    },
+    {
+      "slug": "spp-co",
+      "name": "SPP.co",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://spp.co",
+      "pricingUrl": "https://spp.co",
+      "rate": null
+    },
+    {
+      "slug": "stackby",
+      "name": "Stackby",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://stackby.com",
+      "pricingUrl": "https://stackby.com",
+      "rate": null
+    },
+    {
+      "slug": "syncinc-alt-sequin",
+      "name": "Stacksync",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.stacksync.com",
+      "pricingUrl": "https://www.stacksync.com",
+      "rate": null
+    },
+    {
+      "slug": "stein-hq",
+      "name": "Stein",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://steinhq.com",
+      "pricingUrl": "https://steinhq.com",
+      "rate": null
+    },
+    {
+      "slug": "streamlit-cloud",
+      "name": "Streamlit",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://streamlit.io",
+      "pricingUrl": "https://streamlit.io",
+      "rate": null
+    },
+    {
+      "slug": "suite-dash",
+      "name": "SuiteDash",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://suitedash.com",
+      "pricingUrl": "https://suitedash.com",
+      "rate": null
+    },
+    {
+      "slug": "super-so",
+      "name": "Super",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://super.so",
+      "pricingUrl": "https://super.so",
+      "rate": null
+    },
+    {
+      "slug": "tabidoo",
+      "name": "Tabidoo",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://tabidoo.cloud",
+      "pricingUrl": "https://tabidoo.cloud",
+      "rate": null
+    },
+    {
+      "slug": "tadabase",
+      "name": "Tadabase",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://tadabase.io",
+      "pricingUrl": "https://tadabase.io",
+      "rate": null
+    },
+    {
+      "slug": "teable",
+      "name": "Teable",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://teable.io",
+      "pricingUrl": "https://teable.io",
+      "rate": null
+    },
+    {
+      "slug": "teamdesk",
+      "name": "TeamDesk",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.teamdesk.net",
+      "pricingUrl": "https://www.teamdesk.net",
+      "rate": null
+    },
+    {
+      "slug": "thunkable",
+      "name": "Thunkable",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://thunkable.com",
+      "pricingUrl": "https://thunkable.com",
+      "rate": null
+    },
+    {
+      "slug": "trackvia",
+      "name": "TrackVia",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://trackvia.com",
+      "pricingUrl": "https://trackvia.com",
+      "rate": null
+    },
+    {
+      "slug": "tripetto",
+      "name": "Tripetto",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://tripetto.com",
+      "pricingUrl": "https://tripetto.com",
+      "rate": null
+    },
+    {
+      "slug": "trumpet-app",
+      "name": "trumpet",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://www.sendtrumpet.com",
+      "pricingUrl": "https://www.sendtrumpet.com",
+      "rate": null
+    },
+    {
+      "slug": "queue-co",
+      "name": "UseQueue",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://usequeue.com",
+      "pricingUrl": "https://usequeue.com",
+      "rate": null
+    },
+    {
+      "slug": "v0-dev",
+      "name": "v0",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://v0.dev",
+      "pricingUrl": "https://v0.dev",
+      "rate": null
+    },
+    {
+      "slug": "visyond",
+      "name": "Visyond",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://visyond.com",
+      "pricingUrl": "https://visyond.com",
+      "rate": null
+    },
+    {
+      "slug": "airdeck-alt-whale",
+      "name": "Whalesync",
+      "cat": "spreadsheet-databases",
+      "model": "quote",
+      "desc": "Relational spreadsheet database and table workspace.",
+      "url": "https://www.whalesync.com",
+      "pricingUrl": "https://www.whalesync.com",
+      "rate": null
+    },
+    {
+      "slug": "interval-alt-windmill",
+      "name": "Windmill",
+      "cat": "internal-tools",
+      "model": "quote",
+      "desc": "Internal admin panel and operations tool builder.",
+      "url": "https://www.windmill.dev",
+      "pricingUrl": "https://www.windmill.dev",
+      "rate": null
+    },
+    {
+      "slug": "wized",
+      "name": "Wized",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.wized.com",
+      "pricingUrl": "https://www.wized.com",
+      "rate": null
+    },
+    {
+      "slug": "zendo-app",
+      "name": "Zendo",
+      "cat": "client-portals",
+      "model": "quote",
+      "desc": "Branded client portal and customer workspace platform.",
+      "url": "https://getzendo.io",
+      "pricingUrl": "https://getzendo.io",
+      "rate": null
+    },
+    {
+      "slug": "zoho-creator",
+      "name": "Zoho Creator",
+      "cat": "nocode-app-builders",
+      "model": "quote",
+      "desc": "Visual no-code web and mobile app builder.",
+      "url": "https://www.zoho.com/creator/",
+      "pricingUrl": "https://www.zoho.com/creator/",
+      "rate": null
+    },
+    {
+      "slug": "zoho-forms",
+      "name": "Zoho Forms",
+      "cat": "form-builders",
+      "model": "quote",
+      "desc": "Online form, intake, and conditional workflow builder.",
+      "url": "https://www.zoho.com/forms/",
+      "pricingUrl": "https://www.zoho.com/forms/",
+      "rate": null
+    }
+  ]
+}

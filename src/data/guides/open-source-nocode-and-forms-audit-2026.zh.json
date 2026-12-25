@@ -1,0 +1,240 @@
+{
+  "slug": "open-source-nocode-and-forms-audit-2026",
+  "title": "2026 开源无代码与表单 SPDX 许可核验报告",
+  "subtitle": "完整列出 19 个明确 SPDX 许可的开源项目（合计 330,664 星标，含 17 个活跃与 2 个归档），以及 11 个被排除在开源分类外的 NOASSERTION 项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为公开软件定价与 SPDX 开源许可信息参考，不构成信息安全认证、数据合规建议、法律意见或工程验收结论。项目星标数、最近提交日期与 SPDX 标识均取自 2026-12-25 的 GitHub 核验记录。",
+  "sections": [
+    {
+      "heading": "核验汇总与核心数字",
+      "paragraphs": [
+        "2026-12-25，GridAvocet 对内部后台工具、无代码应用搭建器、表格数据库与表单框架共 30 个 GitHub 项目进行了许可标识核验。只有返回单一明确 SPDX 许可标识的项目，才会进入 GridAvocet 的开源（oss）分类。",
+        "在这 30 个被检测项目中，共有 19 个通过明确 SPDX 核验，合计 330,664 星标：包含 17 个未归档活跃项目（266,182 星标）和 2 个已归档项目（64,482 星标）。其余 11 个项目返回 NOASSERTION（合计 222,831 星标），均已排除在开源分类与 330,664 星标总计之外。"
+      ],
+      "bullets": [
+        "纳入开源分类的明确 SPDX 项目：共 19 个，合计 330,664 星标。",
+        "其中未归档活跃项目：17 个，合计 266,182 星标（占纳入星标总数的 80.5%）。",
+        "其中已归档项目：2 个，合计 64,482 星标（占 19.5%），分别为 pocketbase/pocketbase（2026-10-26）与 ohmyform/ohmyform（2024-10-31）。",
+        "排除的 NOASSERTION 项目：11 个，合计 222,831 星标，不计入开源分类，也不计入 330,664 星标总计。"
+      ]
+    },
+    {
+      "heading": "SPDX 许可与目录分类分布（19 个纳入项目）",
+      "paragraphs": [
+        "宽松许可（MIT 与 Apache-2.0）占 19 个纳入项目中的 13 个，对应 263,460 星标。网络传染或强互惠许可（AGPL-3.0、GPL-3.0 与 OSL-3.0）占 6 个项目，对应 67,204 星标。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可",
+          "项目数",
+          "合计星标",
+          "许可类型",
+          "对应项目"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "8",
+            "178,440",
+            "宽松许可",
+            "pocketbase/pocketbase [ARCHIVED]、refinedev/refine、filamentphp/filament、marmelab/react-admin、SoftwareBrothers/adminjs、surveyjs/survey-library、formkit/formkit、saltcorn/saltcorn"
+          ],
+          [
+            "Apache-2.0",
+            "5",
+            "85,020",
+            "宽松许可",
+            "appsmithorg/appsmith、rjsf-team/react-jsonschema-form、illacloud/illa-builder、gristlabs/grist-core、lowdefy/lowdefy"
+          ],
+          [
+            "AGPL-3.0",
+            "4",
+            "59,659",
+            "网络互惠许可",
+            "ToolJet/ToolJet、heyform/heyform、openblocks-dev/openblocks、ohmyform/ohmyform [ARCHIVED]"
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "5,216",
+            "强互惠许可",
+            "mathesar-foundation/mathesar"
+          ],
+          [
+            "OSL-3.0",
+            "1",
+            "2,329",
+            "SaaS 源码公开许可",
+            "formio/formio"
+          ]
+        ]
+      },
+      "bullets": [
+        "internal-tools（9 个）：ToolJet、Appsmith、Refine、Filament、React Admin、ILLA Builder、AdminJS、Openblocks、Lowdefy。",
+        "form-builders（6 个）：react-jsonschema-form、HeyForm、SurveyJS、FormKit、OhMyForm [ARCHIVED]、Form.io。",
+        "nocode-app-builders（2 个）：PocketBase [ARCHIVED]、Saltcorn。",
+        "spreadsheet-databases（2 个）：Grist、Mathesar。"
+      ]
+    },
+    {
+      "heading": "全部 19 个明确 SPDX 项目清单（精确合计 330,664 星标）",
+      "paragraphs": [
+        "下表完整列出 GridAvocet 开源分类下的全部 19 个明确 SPDX 项目，按 2026-12-25 的 GitHub 星标数从高到低排列。2 个已归档项目均已单独标出 [ARCHIVED]，提醒读者不要只看历史星标数忽略维护状态。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "产品与目录标识",
+          "分类",
+          "SPDX 许可",
+          "星标",
+          "最近提交日期",
+          "状态"
+        ],
+        "rows": [
+          ["pocketbase/pocketbase", "PocketBase (pocketbase-oss)", "nocode-app-builders", "MIT", "61,603", "2026-10-26", "[ARCHIVED]"],
+          ["ToolJet/ToolJet", "ToolJet (tooljet-oss)", "internal-tools", "AGPL-3.0", "41,408", "2026-12-25", "活跃"],
+          ["appsmithorg/appsmith", "Appsmith (appsmith-oss)", "internal-tools", "Apache-2.0", "41,405", "2026-12-25", "活跃"],
+          ["refinedev/refine", "Refine (refine-oss)", "internal-tools", "MIT", "36,170", "2026-09-10", "活跃"],
+          ["filamentphp/filament", "Filament (filament-oss)", "internal-tools", "MIT", "32,779", "2026-12-23", "活跃"],
+          ["marmelab/react-admin", "React Admin (react-admin-oss)", "internal-tools", "MIT", "27,031", "2026-12-23", "活跃"],
+          ["rjsf-team/react-jsonschema-form", "react-jsonschema-form (rjsf-oss)", "form-builders", "Apache-2.0", "15,956", "2026-12-18", "活跃"],
+          ["illacloud/illa-builder", "ILLA Builder (illa-oss)", "internal-tools", "Apache-2.0", "12,377", "2026-12-25", "活跃"],
+          ["gristlabs/grist-core", "Grist (grist-oss)", "spreadsheet-databases", "Apache-2.0", "12,250", "2026-12-25", "活跃"],
+          ["heyform/heyform", "HeyForm (heyform-oss)", "form-builders", "AGPL-3.0", "9,126", "2026-12-25", "活跃"],
+          ["SoftwareBrothers/adminjs", "AdminJS (adminjs-oss)", "internal-tools", "MIT", "9,005", "2025-07-15", "活跃（2026 无提交）"],
+          ["openblocks-dev/openblocks", "Openblocks (openblocks-oss)", "internal-tools", "AGPL-3.0", "6,246", "2023-10-19", "活跃（2026 无提交）"],
+          ["mathesar-foundation/mathesar", "Mathesar (mathesar-oss)", "spreadsheet-databases", "GPL-3.0", "5,216", "2026-12-24", "活跃"],
+          ["surveyjs/survey-library", "SurveyJS (surveyjs-oss)", "form-builders", "MIT", "4,953", "2026-12-25", "活跃"],
+          ["formkit/formkit", "FormKit (formkit-oss)", "form-builders", "MIT", "4,795", "2026-11-24", "活跃"],
+          ["lowdefy/lowdefy", "Lowdefy (lowdefy-oss)", "internal-tools", "Apache-2.0", "3,032", "2026-12-23", "活跃"],
+          ["ohmyform/ohmyform", "OhMyForm (ohmyform-oss)", "form-builders", "AGPL-3.0", "2,879", "2024-10-31", "[ARCHIVED]"],
+          ["formio/formio", "Form.io (formio-oss)", "form-builders", "OSL-3.0", "2,329", "2026-11-18", "活跃"],
+          ["saltcorn/saltcorn", "Saltcorn (saltcorn-oss)", "nocode-app-builders", "MIT", "2,104", "2026-12-16", "活跃"]
+        ]
+      }
+    },
+    {
+      "heading": "归档项目与停更风险提示",
+      "paragraphs": [
+        "GitHub 星标只会累计增长，即使维护团队停止更新也不会减少。把最近提交日期与归档标记放在一起查看，有助于避开已经冻结的代码仓库。"
+      ],
+      "bullets": [
+        "pocketbase/pocketbase [ARCHIVED]（MIT，61,603 星标，最近提交 2026-10-26）：虽然是 19 个明确 SPDX 项目里星标最高的仓库，但目前已在 GitHub 归档。准备采用它的团队需要自备维护能力，或先评估仍在更新的衍生分支。",
+        "ohmyform/ohmyform [ARCHIVED]（AGPL-3.0，2,879 星标，最近提交 2024-10-31）：自 2024 年底起未再更新且已归档。仍在更新的明确 SPDX 表单替代项目包括 heyform/heyform（AGPL-3.0，2026-12-25）、rjsf-team/react-jsonschema-form（Apache-2.0）、surveyjs/survey-library（MIT）与 formkit/formkit（MIT）。",
+        "openblocks-dev/openblocks（AGPL-3.0，6,246 星标，最近提交 2023-10-19）：虽然未打归档标记，但已超过三年没有新提交，上线生产环境前应先核查维护状况。",
+        "SoftwareBrothers/adminjs（MIT，9,005 星标，最近提交 2025-07-15）：未归档，但 2026 年内无新提交，升级 Node.js 依赖前需先行验证兼容性。"
+      ]
+    },
+    {
+      "heading": "全部 11 个被排除的 NOASSERTION 项目清单",
+      "paragraphs": [
+        "2026-12-25 检测的其余 11 个知名仓库均被 GitHub 许可接口返回 NOASSERTION。它们合计 222,831 星标，已全部排除在 GridAvocet 开源分类以及 330,664 星标总计之外。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "GitHub 许可返回",
+          "星标",
+          "最近提交日期",
+          "GridAvocet 目录中的独立状态"
+        ],
+        "rows": [
+          ["nocodb/nocodb", "NOASSERTION", "65,823", "2026-12-23", "独立商业云条目（nocodb，Plus $12/席位/月）"],
+          ["directus/directus", "NOASSERTION", "39,449", "2026-12-22", "独立询价条目（directus-cloud）"],
+          ["Budibase/budibase", "NOASSERTION", "28,491", "2026-12-23", "独立商业云条目（budibase，Pro $299/月）"],
+          ["teableio/teable", "NOASSERTION", "22,130", "2026-12-25", "独立询价条目（teable）"],
+          ["windmill-labs/windmill", "NOASSERTION", "19,248", "2026-12-25", "未收录进当前目录"],
+          ["amplication/amplication", "NOASSERTION", "16,006", "2026-06-30", "未收录进当前目录"],
+          ["formbricks/formbricks", "NOASSERTION", "13,443", "2026-12-25", "独立询价条目（formbricks）"],
+          ["rowyio/rowy", "NOASSERTION", "6,840", "2024-11-23", "未收录进当前目录"],
+          ["bram2w/baserow", "NOASSERTION", "6,600", "2026-12-24", "独立商业云条目（baserow，Premium $10/人/月）"],
+          ["JHumanJ/OpnForm", "NOASSERTION", "4,084", "2026-12-23", "独立询价条目（opnform）"],
+          ["seatable/seatable", "NOASSERTION", "717", "2025-11-12", "独立询价条目（seatable）"]
+        ]
+      }
+    },
+    {
+      "heading": "为什么要把 NOASSERTION 项目排除在开源分类之外",
+      "paragraphs": [
+        "当 GitHub 的自动检测工具无法把仓库里的 LICENSE 文件对应到单一标准 SPDX 许可名称时，就会返回 NOASSERTION。常见原因包括双许可（社区版与商业版并存）、仓库内含受限企业版目录，或使用了自定义源码公开条款。"
+      ],
+      "bullets": [
+        "避免误标免费商用：如果把受限制或需另购商业授权的项目直接归类为“无条件 $0 开源”，团队可能在扩量或对外提供服务时触发意外收费条款。",
+        "保证统计数字可复核：只把返回单一明确 SPDX 标识的 19 个项目计入开源分类，才能确保 330,664 这一星标总计严格对应可查清单。",
+        "NOASSERTION 不等于违法或闭源：nocodb/nocodb、directus/directus、Budibase/budibase、teableio/teable、formbricks/formbricks、bram2w/baserow 都在 2026 年持续更新，其中部分产品也在 GridAvocet 中拥有独立的云版报价条目。",
+        "自建前必须人工复核原文：法务与采购人员应在正式部署前，逐字核对仓库内的 LICENSE 文件、企业版目录边界及商业使用触发条件。"
+      ]
+    },
+    {
+      "heading": "自建成本与托管云方案对比参考",
+      "paragraphs": [
+        "$0 软件授权费只能省下厂商的席位订阅费，并不等于零总成本。自建部署仍需承担服务器资源、数据库备份、证书与版本升级、单点登录配置以及工程师值班时间。"
+      ],
+      "bullets": [
+        "宽松许可后台工具：appsmithorg/appsmith（Apache-2.0，41,405 星标）、refinedev/refine（MIT，36,170）、filamentphp/filament（MIT，32,779）、marmelab/react-admin（MIT，27,031）、illacloud/illa-builder（Apache-2.0，12,377）与 lowdefy/lowdefy（Apache-2.0，3,032），在内部自用场景下的源码公开限制最少。",
+        "互惠许可需先确认使用方式：ToolJet/ToolJet（AGPL-3.0）、heyform/heyform（AGPL-3.0）、mathesar-foundation/mathesar（GPL-3.0）与 formio/formio（OSL-3.0）在修改后对外提供网络服务时可能涉及源码公开义务，使用前应请法务核查。",
+        "托管云价格参照：若运维人力成本高于订阅费，2026 年已核验的托管云方案包括 Baserow Premium（年付 $10/人/月）、NocoDB Plus（$12/席位/月）、Retool Team（年付 $10/搭建者 + $5/内部用户/月）以及 Budibase Pro（固定云端档 $299/月）。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "GridAvocet 收录的 19 个明确 SPDX 开源项目合计多少星标？",
+      "a": "截至 2026-12-25，19 个明确 SPDX 开源项目精确合计 330,664 星标。其中 17 个未归档活跃项目合计 266,182 星标，2 个已归档项目（pocketbase/pocketbase 61,603 星标与 ohmyform/ohmyform 2,879 星标）合计 64,482 星标。"
+    },
+    {
+      "q": "为什么 nocodb/nocodb、directus/directus、Budibase/budibase、teableio/teable 和 bram2w/baserow 不在开源分类里？",
+      "a": "这五个仓库在 2026-12-25 检测中均返回 NOASSERTION，GitHub 未能自动确认为单一标准 SPDX 许可。为了避免混淆双许可或受限企业版条款，GridAvocet 将全部 11 个 NOASSERTION 项目（合计 222,831 星标）统一排除在开源分类和 330,664 星标总计之外。"
+    },
+    {
+      "q": "pocketbase/pocketbase 和 ohmyform/ohmyform 还在持续更新吗？",
+      "a": "没有。截至 2026-12-25，这两个仓库均已在 GitHub 标为 [ARCHIVED]：pocketbase/pocketbase 最近提交为 2026-10-26（61,603 星标，MIT），ohmyform/ohmyform 最近提交为 2024-10-31（2,879 星标，AGPL-3.0）。它们因 SPDX 标识清晰而留在总计中，但选用前必须考虑已归档状态。"
+    },
+    {
+      "q": "19 个明确 SPDX 项目里，还有哪些在 2026 年没有新提交？",
+      "a": "共有 3 个仓库在 2026 年内无新提交：已归档的 ohmyform/ohmyform（2024-10-31），以及未归档的 SoftwareBrothers/adminjs（2025-07-15）与 openblocks-dev/openblocks（2023-10-19）。"
+    },
+    {
+      "q": "看到 MIT 或 Apache-2.0 标识后，是否完全不用检查许可文件？",
+      "a": "不是。SPDX 检测结果只反映 GitHub 自动识别到的根目录主许可。正式部署前仍应核对版权声明要求、商标条款、可选付费插件及第三方依赖许可。"
+    }
+  ],
+  "sources": [
+    { "label": "GridAvocet 目录", "url": "https://gridavocet.windseed.app" },
+    { "label": "pocketbase/pocketbase（MIT，[ARCHIVED]）", "url": "https://github.com/pocketbase/pocketbase" },
+    { "label": "ToolJet/ToolJet（AGPL-3.0）", "url": "https://github.com/ToolJet/ToolJet" },
+    { "label": "appsmithorg/appsmith（Apache-2.0）", "url": "https://github.com/appsmithorg/appsmith" },
+    { "label": "refinedev/refine（MIT）", "url": "https://github.com/refinedev/refine" },
+    { "label": "filamentphp/filament（MIT）", "url": "https://github.com/filamentphp/filament" },
+    { "label": "marmelab/react-admin（MIT）", "url": "https://github.com/marmelab/react-admin" },
+    { "label": "rjsf-team/react-jsonschema-form（Apache-2.0）", "url": "https://github.com/rjsf-team/react-jsonschema-form" },
+    { "label": "illacloud/illa-builder（Apache-2.0）", "url": "https://github.com/illacloud/illa-builder" },
+    { "label": "gristlabs/grist-core（Apache-2.0）", "url": "https://github.com/gristlabs/grist-core" },
+    { "label": "heyform/heyform（AGPL-3.0）", "url": "https://github.com/heyform/heyform" },
+    { "label": "SoftwareBrothers/adminjs（MIT）", "url": "https://github.com/SoftwareBrothers/adminjs" },
+    { "label": "openblocks-dev/openblocks（AGPL-3.0）", "url": "https://github.com/openblocks-dev/openblocks" },
+    { "label": "mathesar-foundation/mathesar（GPL-3.0）", "url": "https://github.com/mathesar-foundation/mathesar" },
+    { "label": "surveyjs/survey-library（MIT）", "url": "https://github.com/surveyjs/survey-library" },
+    { "label": "formkit/formkit（MIT）", "url": "https://github.com/formkit/formkit" },
+    { "label": "lowdefy/lowdefy（Apache-2.0）", "url": "https://github.com/lowdefy/lowdefy" },
+    { "label": "ohmyform/ohmyform（AGPL-3.0，[ARCHIVED]）", "url": "https://github.com/ohmyform/ohmyform" },
+    { "label": "formio/formio（OSL-3.0）", "url": "https://github.com/formio/formio" },
+    { "label": "saltcorn/saltcorn（MIT）", "url": "https://github.com/saltcorn/saltcorn" },
+    { "label": "nocodb/nocodb（NOASSERTION）", "url": "https://github.com/nocodb/nocodb" },
+    { "label": "directus/directus（NOASSERTION）", "url": "https://github.com/directus/directus" },
+    { "label": "Budibase/budibase（NOASSERTION）", "url": "https://github.com/Budibase/budibase" },
+    { "label": "teableio/teable（NOASSERTION）", "url": "https://github.com/teableio/teable" },
+    { "label": "windmill-labs/windmill（NOASSERTION）", "url": "https://github.com/windmill-labs/windmill" },
+    { "label": "amplication/amplication（NOASSERTION）", "url": "https://github.com/amplication/amplication" },
+    { "label": "formbricks/formbricks（NOASSERTION）", "url": "https://github.com/formbricks/formbricks" },
+    { "label": "rowyio/rowy（NOASSERTION）", "url": "https://github.com/rowyio/rowy" },
+    { "label": "bram2w/baserow（NOASSERTION）", "url": "https://github.com/bram2w/baserow" },
+    { "label": "JHumanJ/OpnForm（NOASSERTION）", "url": "https://github.com/JHumanJ/OpnForm" },
+    { "label": "seatable/seatable（NOASSERTION）", "url": "https://github.com/seatable/seatable" },
+    { "label": "NocoDB 云版官方定价", "url": "https://nocodb.com/pricing" },
+    { "label": "Baserow 云版官方定价", "url": "https://baserow.io/pricing" },
+    { "label": "Budibase 云版官方定价", "url": "https://budibase.com/pricing/" },
+    { "label": "Retool 官方定价", "url": "https://retool.com/pricing" }
+  ]
+}

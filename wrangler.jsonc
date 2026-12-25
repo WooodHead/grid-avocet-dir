@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "grid-avocet-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "grid-avocet-dir-dev",
+      "routes": [{ "pattern": "gridavocet-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "c1aa90340cb4a4069f55ae806ab8926c"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "grid-avocet-dir-db-dev",
+        "database_id": "7cb56c33-87b5-4708-b249-09b0b61aad02"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "grid-avocet-dir",
+      "routes": [{ "pattern": "gridavocet.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["47 17 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "c1aa90340cb4a4069f55ae806ab8926c"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "grid-avocet-dir-db",
+        "database_id": "804800a8-9818-4ddc-b325-e8ba4cee0998"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}
